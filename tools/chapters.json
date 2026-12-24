@@ -1,0 +1,49 @@
+{
+  "source_pdf": "T4 BT PKA - Pengajian Kejuruteraan Awam_Tingkatan 4 MPET.pdf",
+  "chapters": [
+    {
+      "chapter": 1,
+      "slug": "bab-01-pengenalan-kepada-kejuruteraan-awam",
+      "title": "Pengenalan kepada Kejuruteraan Awam",
+      "pages": [10, 57],
+      "sections": [
+        "1.1 Kepentingan Kejuruteraan Awam",
+        "1.2 Nilai dan Etika Profesional",
+        "1.3 Keselamatan dan Kesihatan Pekerjaan di Tapak Bina",
+        "1.4 Penilaian dan Pengurusan Risiko"
+      ]
+    },
+    {
+      "chapter": 2,
+      "slug": "bab-02-bahan-dan-struktur-binaan",
+      "title": "Bahan dan Struktur Binaan",
+      "pages": [58, 123],
+      "sections": [
+        "2.1 Bahan Binaan",
+        "2.2 Struktur Binaan",
+        "2.3 Rasuk"
+      ]
+    },
+    {
+      "chapter": 3,
+      "slug": "bab-03-pembinaan-bangunan",
+      "title": "Pembinaan Bangunan",
+      "pages": [124, 187],
+      "sections": [
+        "3.1 Penyiasatan Tapak",
+        "3.2 Proses Pembinaan",
+        "3.3 Taksiran",
+        "3.4 Pengurusan Projek"
+      ]
+    },
+    {
+      "chapter": 4,
+      "slug": "bab-04-ukur-kejuruteraan",
+      "title": "Ukur Kejuruteraan",
+      "pages": [188, 242],
+      "sections": [
+        "4.1 Kerja Geomatik (Ukur Tanah)"
+      ]
+    }
+  ]
+}

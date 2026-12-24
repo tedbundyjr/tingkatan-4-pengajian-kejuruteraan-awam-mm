@@ -1,0 +1,478 @@
+{
+  "chapter": 1,
+  "slug": "bab-01-pengenalan-kepada-kejuruteraan-awam",
+  "title": "Pengenalan kepada Kejuruteraan Awam",
+  "subject": "Pengajian Kejuruteraan Awam Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Pengajian Kejuruteraan Awam Tingkatan 4 (KPM)",
+  "root_title": "BAB 1: PENGENALAN KEPADA KEJURUTERAAN AWAM",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "1.1",
+      "title": "Kepentingan Kejuruteraan Awam",
+      "subtopics": [
+        {
+          "code": "1.1.1",
+          "title": "Definisi Kejuruteraan Awam",
+          "nodes": [
+            "Kejuruteraan awam ialah bidang berkaitan perancangan, reka bentuk, pembinaan dan penyelenggaraan kemudahan demi keselesaan pengguna sambil memastikan alam sekitar terpelihara",
+            "Empat aspek utama: merancang, mereka bentuk, membina dan menyelenggara kemudahan serta keselesaan kepada pengguna",
+            "Pembangunan infrastruktur dan kemudahan awam bertujuan meningkatkan taraf hidup penduduk termasuk pendapatan, pekerjaan dan pendidikan",
+            "Pembangunan perlu dijalankan sekata agar kehendak generasi hari ini tidak memudaratkan kehendak generasi akan datang",
+            "Bidang ini menyelesaikan masalah sosioekonomi negara melalui pengaruh terhadap kesejahteraan rakyat, kualiti kehidupan, daya saing dan kemampanan",
+            "Kejuruteraan awam dalam pembangunan rangkaian infrastruktur meliputi pengangkutan, jambatan, bangunan, bekalan air dan pembentungan",
+            "Kata kunci bab ini ialah tapak bina, etika, kerjaya, kelestarian dan risiko",
+            "Standard kandungan bab: 1.1 Kepentingan, 1.2 Nilai dan etika, 1.3 KKP di tapak bina, 1.4 Penilaian dan pengurusan risiko",
+            "Aktiviti: dapatkan skop kerja bagi setiap bidang kejuruteraan awam dan bincangkan bersama rakan sekelas"
+          ]
+        },
+        {
+          "code": "1.1.2",
+          "title": "Bidang dan Prospek Kerjaya dalam Kejuruteraan Awam",
+          "nodes": [
+            "Kejuruteraan awam ialah bidang kejuruteraan yang paling luas dan terawal, melibatkan kerja merancang, mereka bentuk, membina dan menyelenggara",
+            "Sembilan bidang (Rajah 1.1): struktur, alam sekitar, geomatik, bahan, pengangkutan, geoteknikal, pembinaan, pantai dan sumber air",
+            "Skop kerja merangkumi bangunan, jalan raya, terusan, empangan, bekalan air dan rawatan air kumbahan",
+            "Cabaran utama: penggunaan sumber asli secara efektif dan efisien sambil menjamin kelestarian alam sekitar",
+            "Jurutera awam bertindak sebagai perancang, pereka bentuk dan pembina serta bertanggungjawab ke atas kekukuhan struktur selepas siap",
+            "Sebagai pengurus projek, jurutera awam memastikan tempoh, kos dan kualiti projek pembinaan dapat dicapai",
+            "Lepasan sektor awam: mereka bentuk kemudahan, menyelia projek kerajaan atau mengendali operasi dan penyelenggaraan infrastruktur",
+            "Lepasan sektor swasta boleh bekerja dengan pihak perunding, kontraktor dan pemaju, atau membuka syarikat perundingan sendiri",
+            "Pemegang Ijazah Sarjana dan Kedoktoran boleh menjadi tenaga pengajar serta penyelidik di IPTA, IPTS dan agensi penyelidikan",
+            "Peranan jurutera awam: membuat penelitian intensif terhadap teknologi kejuruteraan dan kesannya kepada pembinaan",
+            "Jurutera awam perlu prihatin dengan masalah sosial serta berkebolehan dalam ekonomi, pengurusan, teknologi komputer dan kemasyarakatan"
+          ]
+        },
+        {
+          "code": "1.1.3",
+          "title": "Pihak yang Terlibat dalam Projek Pembinaan Kejuruteraan Awam",
+          "nodes": [
+            "Enam pihak terlibat: klien, perunding, institusi kewangan, pihak berkuasa, kontraktor serta pembekal bahan dan alatan",
+            "Klien ialah pemilik projek daripada pihak kerajaan, agensi atau swasta yang menyediakan peruntukan kewangan serta idea dan konsep projek",
+            "Perunding ialah pasukan teknikal: arkitek, jurutera awam, jurutera mekanikal, jurutera elektrik, juruukur bahan dan juruukur tanah",
+            "Perunding menyediakan reka bentuk, lukisan dan spesifikasi, mengurus kontrak serta pembayaran kemajuan, dan mewakili klien di tapak bina",
+            "Arkitek menyediakan ringkasan projek, pelan konsep, pelan susun atur dan lukisan butiran bangunan mengikut kehendak klien",
+            "Institusi kewangan ialah bank tempatan berdaftar dengan Bank Negara Malaysia yang menyediakan pinjaman modal permulaan kepada kontraktor",
+            "Bank menyediakan Bon Pelaksanaan, Bayaran Pendahuluan dan Jaminan Reka Bentuk dalam bentuk Jaminan Bank mengikut syarat kontrak",
+            "Pihak berkuasa antaranya PBT, JKR, PTG, JAS, Bomba, pihak berkuasa air, TNB, JPS dan JPP yang meluluskan permohonan, pelan dan CCC",
+            "Perakuan Penyiapan dan Pematuhan (CCC) dikeluarkan oleh pihak berkuasa sebelum projek diserahkan kepada klien",
+            "Kontraktor melaksanakan projek dengan menyediakan pekerja, bahan binaan, peralatan serta melantik subkontraktor mengikut lukisan perunding",
+            "CIDB mengklasifikasikan kontraktor berdaftar kepada gred G1 hingga G7 yang menentukan had serta keupayaan menender projek",
+            "Had nilai tender (Jadual 1.3): G1 RM200 000 ke bawah, G3 sehingga RM1 000 000, G5 sehingga RM5 000 000, G7 RM10 000 001 ke atas",
+            "Pembekal bahan membekalkan simen, pasir, batu baur kasar, tetulang, bata, kayu dan loji yang menepati spesifikasi perunding"
+          ]
+        },
+        {
+          "code": "1.1.4",
+          "title": "Elemen Kelestarian dan Teknologi Hijau dalam Kejuruteraan Awam",
+          "nodes": [
+            "Elemen kelestarian ialah keadaan yang tidak berubah-ubah, kekal dan tetap; teknologi hijau pula merujuk produk, peralatan atau sistem yang mesra alam",
+            "Teknologi hijau meminimumkan degradasi persekitaran, pelepasan gas rumah hijau rendah atau sifar serta menggalakkan sumber boleh diperbaharui",
+            "Pembangunan lestari mengambil kira keseimbangan empat perkara: tenaga, persekitaran, ekonomi dan sosial",
+            "Kesan positif pembangunan lestari: alam sekitar terpelihara, pematuhan konsep kelestarian dan kehidupan berkualiti",
+            "Rumah hijau menggunakan panel solar, lantai bebas VOC, takungan air hujan, cat warna cerah serta pokok di timur dan barat rumah",
+            "REHDA memperkenalkan inisiatif GreenRE sebagai standard penilaian teknologi hijau industri hartanah yang dikenali antarabangsa",
+            "BIM diperkenalkan tahun 2009, menggunakan model pintar 3D berpangkalan objek dan menjimatkan 15% hingga 20% masa perancangan serta reka bentuk",
+            "Projek kerajaan bernilai RM100 juta ke atas akan menggunakan sekurang-kurangnya tahap 2 BIM pada tahun 2019 di bawah CITP",
+            "Dasar Teknologi Hijau Negara (DTHN) dilancarkan Julai 2009 berasaskan empat tunggak: tenaga, alam sekitar, ekonomi dan sosial",
+            "Pengangkutan lestari: kira-kira 32% pengguna jalan raya Malaysia menggunakan pengangkutan awam berbanding melebihi 70% di Jepun dan Eropah",
+            "Elemen binaan bangunan lestari: lokasi dan tapak, bangunan, aksessibiliti serta sistem pengangkutan, dan landskap",
+            "MSMA yang dibangunkan JPS menggantikan Tatacara Reka Bentuk Perparitan Bandar 1975 dan mengawal pelepasan air melalui kolam takungan"
+          ]
+        },
+        {
+          "code": "1.1.5",
+          "title": "Kepentingan Kejuruteraan Awam dalam Pembangunan Negara",
+          "nodes": [
+            "Kejuruteraan awam perlu sentiasa mengutamakan inovasi dalam komposisi produk, struktur dan kaedah baharu dengan pengetahuan saintifik kreatif",
+            "Pembinaan projek merangkumi pengangkutan, jambatan, bangunan dan bekalan air bagi meningkatkan pendapatan, pekerjaan serta peluang pendidikan",
+            "Pembangunan perlu seimbang agar pembangunan hari ini tidak memudaratkan kehendak generasi akan datang",
+            "Industri pembinaan ialah pemangkin utama transformasi ekonomi Malaysia melalui projek infrastruktur berimpak tinggi di bawah RMK-10 dan RMK-11",
+            "Industri pembinaan yang cekap, berkualiti dan berimpak tinggi penting untuk membangunkan ekonomi serta menarik pelaburan",
+            "Kemudahan luar bandar dinaik taraf, kecekapan pengangkutan awam dipertingkatkan dan kawasan bandar menjadi fokus utama pembangunan negara",
+            "Rangkaian infrastruktur yang lengkap menjadikan Malaysia sebahagian daripada rantaian ekonomi antarabangsa dan meningkatkan pelaburan asing",
+            "Perluasan infrastruktur menyumbang kepada pertumbuhan pelancongan domestik serta merentasi sempadan ke Singapura, Thailand, Brunei dan Indonesia",
+            "CITP diperkenalkan CIDB pada tahun 2015 untuk tempoh lima tahun 2016 hingga 2020 bagi mentransformasikan industri pembinaan",
+            "Empat teras CITP: kualiti keselamatan dan profesionalisme, kelestarian alam sekitar, produktiviti serta pengantarabangsaan (18 inisiatif)"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "1.2",
+      "title": "Nilai dan Etika Profesional",
+      "subtopics": [
+        {
+          "code": "1.2.1",
+          "title": "Nilai dan Etika Profesional dalam Sektor Pekerjaan",
+          "nodes": [
+            "Etika ialah panduan tenaga kerja profesional seperti jurutera untuk membina, meningkat dan mempertahankan integriti, kejujuran dan maruah profesion",
+            "Istilah etika berasal daripada perkataan Greek ethos yang bermaksud character, iaitu perwatakan dan keperibadian",
+            "Profesion kejuruteraan dikawal oleh kod etika yang menjadi panduan ahlinya; kod etika ialah kenyataan peraturan apa yang perlu dibuat dan dihindarkan",
+            "Badan profesional kejuruteraan yang mempunyai kod etika ialah Lembaga Jurutera Malaysia (BEM) dan Lembaga Teknologis Malaysia (MBOT)",
+            "Nilai dan etika merupakan dua elemen teras pembangunan modal insan berdaya saing sebagai tenaga kerja profesional",
+            "Etika kerja profesional ialah garis panduan yang membolehkan pengawalan tingkah laku serta pengawasan dan penilaian tindakan dari semasa ke semasa",
+            "Kepatuhan merujuk kepada tingkah laku menyetujui permintaan pihak lain, contohnya jurutera awam mematuhi arahan pengurus projek",
+            "Kepatuhan etika merangkumi pelbagai disiplin ilmu: sosiologi atau peradaban, psikologi serta etika kejuruteraan",
+            "Isu: pendidikan etika dalam kejuruteraan kurang berbanding bidang perubatan; jurutera perlu berdaftar dengan badan profesional",
+            "Masalah kualiti pembinaan seperti retak dan runtuh berpunca daripada kurangnya kepatuhan nilai dan etika semasa bekerja",
+            "Menurut Mohamad Aziz, USM (2015), masalah universal projek termasuk etika kerja, dokumentasi kontrak, pertelingkahan tapak dan kelewatan kerja",
+            "Lima fungsi kod etika: inspirasi dan tunjuk ajar, halangan dan disiplin, mempertahankan status, sumbangan kepada imej profesion serta sokongan"
+          ]
+        },
+        {
+          "code": "1.2.2",
+          "title": "Keberkesanan Nilai dan Etika Profesional dalam Industri",
+          "nodes": [
+            "Nilai dan etika profesional perlu diterapkan dalam industri pembinaan negara agar industri ini boleh dijadikan contoh",
+            "Keselamatan: jurutera membina rangka bangunan, tembok penahan laut, jambatan, menara, stesen jana kuasa, terowong dan landasan kereta api",
+            "Tugas ini memerlukan kemahiran, kebijaksanaan dan pengetahuan teknikal dalam mereka bentuk serta pembinaan",
+            "Peranan jurutera bukan sahaja menganalisis reka bentuk kejuruteraan tetapi turut mengutamakan faktor keselamatan reka bentuk tersebut",
+            "Kebertanggungjawaban jurutera dinilai oleh majikan dan memenuhi agenda negara berasaskan Revolusi Industri 4.0 (IR 4.0)",
+            "Revolusi Industri 4.0 berfokus kepada persekitaran sosial, etika dan kelestarian",
+            "Kebolehpasaran: kemahiran teknikal, kemahiran komunikasi dan kemahiran tingkah laku diperlukan oleh majikan industri",
+            "Etika jurutera sangat diperlukan bagi memartabatkan profesion kejuruteraan dalam masyarakat umum"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "1.3",
+      "title": "Keselamatan dan Kesihatan Pekerjaan di Tapak Bina",
+      "subtopics": [
+        {
+          "code": "1.3.1",
+          "title": "Akta Keselamatan dan Kesihatan Pekerjaan (AKKP) 1994",
+          "nodes": [
+            "Keselamatan di tapak bina berkaitan pencegahan kemalangan, kecederaan atau penyakit pekerja; pekerja kurang sihat lebih berisiko mengalami kemalangan",
+            "Pencegahan kemalangan mengurangkan kos rawatan, pampasan, kehilangan produktiviti, ketidakhadiran, kerosakan harta benda dan hilang upaya",
+            "AKKP 1994 diwartakan pada 24 Februari 1994 bagi memastikan keselamatan, kesihatan dan kebajikan pekerja dilindungi daripada aktiviti berisiko",
+            "Faktor pengenalan AKKP: kelemahan Akta Kilang dan Jentera 1967 serta statistik kemalangan tempat kerja yang meningkat setiap hari",
+            "Di bawah AKKP 1994, majikan bertanggungjawab mengambil berat keselamatan dan kesihatan pekerja serta orang lain di kawasan tersebut",
+            "Akta 514 turut menubuhkan Majlis Negara bagi Keselamatan dan Kesihatan Pekerjaan; petikan akta bertarikh 25 Februari 1994",
+            "Sepanjang lima tahun sejak 2012, seramai 546 pekerja industri pembinaan maut semasa bekerja (Sumber: Buletin CIDB)",
+            "Kematian pekerja pembinaan pada tahun 2016 ialah 160 orang, tertinggi sejak 1999; pada tahun 2018 seramai 81 orang maut",
+            "Jadual 1.4 sehingga Oktober 2018: sektor pembinaan mencatat 148 kes (61 THUK, 6 HUK, 81 maut) daripada 2 660 kes keseluruhan",
+            "Empat faktor kemalangan (CIDB 2018): persekitaran tempat kerja 32.3%, pengangkutan dan alat angkat 23.3%, jentera 7.5%, perancah 6.4%",
+            "SHO (Pegawai Keselamatan dan Kesihatan) dan SSS (Pegawai Keselamatan Tapak) bertanggungjawab mengurangkan faktor risiko kemalangan",
+            "Tiga pendekatan JKKP: promosi melalui prinsip OSHCIM, penguatkuasaan tindakan perundangan, serta keberkesanan dan kecekapan JKKP"
+          ]
+        },
+        {
+          "code": "1.3.2",
+          "title": "Amalan Keselamatan dan Kesihatan Pekerjaan di Tapak Bina",
+          "nodes": [
+            "Majikan perlu mengambil langkah proaktif dan memastikan sistem pengurusan keselamatan serta kesihatan dilaksanakan dan dipantau keberkesanannya",
+            "Majikan menganjurkan kursus NIOSH agar majikan dan pekerja jelas tanggungjawab serta peranan masing-masing; NIOSH ditubuhkan 1 Disember 1992",
+            "Langkah 1 Polisi Keselamatan: dokumen penyataan hasrat bertulis pengurusan tertinggi yang menggariskan tanggungjawab majikan dan pekerja",
+            "Langkah 2: Jawatankuasa Keselamatan dan Kesihatan wajib ditubuhkan bagi tapak bina dengan 40 orang pekerja atau lebih (Seksyen 30 AKKP)",
+            "Jawatankuasa melantik pegawai SHO atau SSS yang kompeten seperti Peraturan KKP (Pegawai Keselamatan dan Kesihatan) 1997 atau arahan DOSH",
+            "Langkah 3 Mentaksir Risiko: pemeriksaan dan pemantauan tapak oleh majikan atau penyelia bagi mengenal pasti keadaan selamat atau tidak",
+            "Langkah 4 Pendidikan dan Latihan: latihan keselamatan ialah medium paling berkesan mengurangkan kes kemalangan di tapak bina",
+            "Isu jatuh dari tempat tinggi: lebih 40 000 kecederaan dan kematian dilaporkan di seluruh dunia, 33% daripadanya mengakibatkan kematian",
+            "Pekerja yang bekerja di bahagian bangunan melebihi dua meter perlu dibekalkan kelengkapan perlindungan diri (PPE) yang bersesuaian",
+            "Isu lain: penguatkuasaan lemah kerana sikap pekerja, latihan keselamatan 30 minit hingga 1 jam tidak diprioritaskan dan peruntukan kewangan kecil",
+            "SHO mempunyai kuasa menghentikan operasi di tapak bina jika berlaku kemalangan atau ketidakpatuhan AKKP 1994"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "1.4",
+      "title": "Penilaian dan Pengurusan Risiko",
+      "subtopics": [
+        {
+          "code": "1.4.1",
+          "title": "HIRARC (Hazard Identification, Risk Assessment and Risk Control)",
+          "nodes": [
+            "HIRARC ialah Pengenalpastian Hazard, Penaksiran Risiko dan Kawalan Risiko yang penting untuk merancang, mengurus dan melaksanakan operasi organisasi",
+            "Hazard ialah punca atau keadaan berpotensi mendatangkan mudarat seperti kecederaan, kerosakan harta atau kerosakan alam sekitar",
+            "Risiko ialah kecenderungan atau kemungkinan berlakunya sesuatu perkara buruk kesan daripada pelaksanaan sesuatu tindakan",
+            "Risiko wujud pada pelbagai peringkat kitar hayat projek dan tidak boleh dihapuskan, namun boleh diminimumkan serta dikawal",
+            "Tujuan HIRARC: mengenal pasti semua faktor hazard, mempertimbangkan kemungkinan dan keterukan mudarat, serta merancang langkah pencegahan",
+            "Proses HIRARC melibatkan empat langkah: mengenal pasti hazard, penaksiran risiko, pengawalan risiko dan proses dokumentasi",
+            "Penaksiran risiko melibatkan penentuan kemungkinan berlakunya hazard dan keterukan hazard",
+            "Secara matematik, risiko boleh dihitung dengan persamaan: Risiko = Kemungkinan × Keterukan",
+            "Kemungkinan ialah kejadian yang mungkin berlaku dalam tempoh khusus atau dalam keadaan tertentu",
+            "Keterukan ialah hasil kejadian berlaku seperti teruknya kecederaan, kerosakan harta atau gangguan kepada alam sekitar",
+            "Rujukan pelaksanaan HIRARC ialah Garis Panduan HIRARC 2008 yang disediakan untuk kegunaan organisasi"
+          ]
+        },
+        {
+          "code": "1.4.2",
+          "title": "Aktiviti Penilaian dan Pengurusan Risiko Berdasarkan HIRARC",
+          "nodes": [
+            "Mengenal pasti hazard daripada aktiviti kerja di tapak bina ialah langkah awal dalam proses penilaian dan pengurusan risiko",
+            "Tujuan pengenalpastian hazard: menentukan operasi kritikal projek iaitu tugasan yang mendatangkan risiko ketara kepada KKP pekerja",
+            "Hazard berkaitan dengan kelengkapan tertentu disebabkan sumber tenaga, keadaan kerja atau aktiviti yang dilaksanakan",
+            "Hazard boleh dibahagikan kepada tiga kumpulan: hazard kesihatan, hazard keselamatan dan hazard alam sekitar",
+            "Semua risiko yang dikenal pasti perlu direkodkan menghasilkan senarai risiko mengikut kategori yang bersesuaian",
+            "Pemantauan dan kajian semula hazard dilakukan secara berterusan sehingga peringkat penyerahan projek",
+            "Majikan dituntut meningkatkan pengetahuan dalam bidang pengurusan risiko yang berkaitan dengan bahaya di tapak bina",
+            "Majikan, pengurus, penyelia, pekerja dan kontraktor perlu dilengkapi pengetahuan, kemahiran dan kompetensi mengenal pasti hazard",
+            "Carta aliran HIRARC melibatkan wakil pekerja dan wakil majikan melalui perundingan serta semakan berterusan",
+            "Proses pengawalan risiko: mengelaskan aktiviti kerja, mengenal pasti hazard, penaksiran risiko, pelan tindakan kawalan (jika perlu) dan pelaksanaan"
+          ]
+        },
+        {
+          "code": "1.4.3",
+          "title": "Analisis Aktiviti Penilaian dan Pengurusan Risiko Berdasarkan HIRARC",
+          "nodes": [
+            "Penaksiran risiko ialah proses analisis berterusan bagi menentukan sama ada sesuatu risiko perlu diurus pada peringkat seterusnya",
+            "Risiko projek ditaksir untuk menentukan kadar kemungkinan berlaku, impak kepada kos, jadual dan kualiti, serta pemilik risiko yang sesuai",
+            "Tiga kes risiko mungkin tidak perlu diurus: kemungkinan terlalu kecil, impak tidak signifikan, dan risiko di luar projek",
+            "Kadar risiko ditentukan berdasarkan kemungkinan (L) dan keterukan (S) menggunakan Matriks Risiko (Jadual 1.7)",
+            "Lima kategori kemungkinan: paling mungkin (5), mungkin (4), dapat dijangka (3), jarang-jarang sekali (2), tidak dapat dijangka (1)",
+            "Lima kategori keterukan: malapetaka (5), fatal (4), serius (3), ringan (2), sedikit sahaja (1)",
+            "Risiko relatif dihitung dengan formula L × S yang menghasilkan nilai antara 1 hingga 25 dalam matriks risiko",
+            "Nilai risiko relatif (Jadual 1.8): 15–25 Tinggi, 5–12 Sederhana dan 1–4 Rendah",
+            "Risiko Tinggi memerlukan tindakan segera mengawal hazard dan didokumenkan dalam borang penaksiran risiko termasuk tarikh siap",
+            "Risiko Sederhana memerlukan pendekatan terancang serta langkah sementara; Risiko Rendah boleh diterima tanpa pengurangan selanjutnya",
+            "Contoh: pekerja melepa dinding luar tingkat 12 tanpa PPE di kondominium 25 tingkat, L = 5 dan S = 5, maka risiko relatif 25 (TINGGI)",
+            "Hanya aktiviti risiko berkadar tinggi dianalisis untuk menentukan tindakan sesuai, faktor risiko serta kesan yang mungkin"
+          ]
+        },
+        {
+          "code": "1.4.4",
+          "title": "Menilai Dapatan Aktiviti Penilaian dan Pengurusan Risiko Berserta Cadangan Penambahbaikan Berdasarkan Situasi",
+          "nodes": [
+            "Hazard dikawal pada puncanya atau berhampiran puncanya yang dikenali sebagai kawalan kejuruteraan",
+            "Jika kawalan kejuruteraan gagal, hazard dikawal sepanjang laluannya kepada pekerja; PPE ialah kaedah kawalan yang terakhir",
+            "Pemilihan kawalan perlu menilai kawalan jangka pendek dan jangka panjang serta melaksanakan langkah sementara melindungi pekerja",
+            "Keberkesanan kawalan risiko mestilah diperiksa secara berkala semasa pemeriksaan, penyelenggaraan rutin dan aktiviti lain",
+            "Jika tindakan pengawalan tidak mengatasi risiko, penilaian semula wajib dilaksanakan untuk mendapatkan tindakan pengurusan baharu",
+            "Risiko baharu perlu sentiasa dikenal pasti; sekiranya berkadar tinggi, proses menganalisis risiko hendaklah dilaksanakan",
+            "Maklumat risiko perlu dikemas kini dan risiko yang telah dikawal boleh dikeluarkan daripada senarai dengan pemantauan berterusan",
+            "Pengurus Projek bertanggungjawab memantau semua aspek pengurusan risiko kecuali aktiviti itu ditugaskan kepada seorang Pengurus Risiko",
+            "Status risiko dilaporkan dalam setiap mesyuarat status projek dengan kajian semula penuh setiap bulan atau mengikut kesesuaian",
+            "Tindakan menangani risiko disepadukan dalam perancangan dan penjadualan seperti Microsoft Project dan Primavera"
+          ]
+        },
+        {
+          "code": "1.4.5",
+          "title": "Dokumentasi Penilaian dan Pengurusan Risiko Berdasarkan HIRARC",
+          "nodes": [
+            "Pengurus Projek perlu menyedia dan menghantar laporan berkala aktiviti pengurusan risiko dengan kekerapan ditetapkan dalam mesyuarat",
+            "Laporan memerlukan status terkini setiap risiko, risiko baharu, isu yang memerlukan perhatian pihak atasan serta pengajaran dan iktibar",
+            "Selepas projek siap, Pengurus Projek menyediakan Laporan Akhir Risiko dalam tempoh dua minggu selepas tarikh projek diserahkan",
+            "Input Laporan Akhir Risiko diperoleh daripada semua Laporan Status Risiko dan merakamkan pengajaran serta iktibar pengurusan risiko",
+            "Terdapat lima dokumen utama untuk merancang, menilai, mengawal, memantau dan merumuskan pengurusan risiko sepanjang kitar hayat projek",
+            "Langkah 1 hingga 4: lengkapkan borang HIRARC, rekod nama serta jawatan pasukan, nyatakan aliran proses kerja dan senaraikan aktiviti kerja",
+            "Langkah 5 hingga 7: kenal pasti hazard setiap aktiviti, tentukan kesan setiap hazard dan rekodkan langkah kawalan sedia ada",
+            "Langkah 8 hingga 9: tentukan kadar kemungkinan (L) daripada Jadual 1.5 dan keterukan (S) daripada Jadual 1.6, kemudian tetapkan risiko",
+            "Langkah 10 hingga 11: sarankan langkah kawalan sesuai dan tetapkan orang pelaksana serta tarikh dan status tindakan susulan",
+            "Langkah 13 hingga 14: laksanakan satu lagi pusingan HIRARC selepas kawalan dan semak HIRARC setiap tiga tahun atau apabila proses berubah",
+            "Contoh borang: kerja melepa dinding luar tingkat 4 pada 25 Julai 2018; hazard pelantar rosak, L = 4, S = 5, risiko 20 (Tinggi)"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Kejuruteraan awam: perancangan, reka bentuk, pembinaan dan penyelenggaraan kemudahan sambil memelihara alam sekitar",
+        "Sembilan bidang: struktur, alam sekitar, geomatik, bahan, pengangkutan, geoteknikal, pembinaan, pantai dan sumber air",
+        "Enam pihak projek pembinaan: klien, perunding, institusi kewangan, pihak berkuasa, kontraktor serta pembekal bahan dan alatan",
+        "Kontraktor CIDB gred G1 hingga G7 menentukan had nilai tender: G1 RM200 000 ke bawah, G7 RM10 000 001 ke atas",
+        "Kelestarian mengimbangi tenaga, persekitaran, ekonomi dan sosial; teknologi hijau meminimumkan gas rumah hijau dan menjimatkan sumber",
+        "Inisiatif hijau: GreenRE oleh REHDA, BIM sejak tahun 2009 dan DTHN dilancarkan Julai 2009 dengan empat tunggak",
+        "Kejuruteraan awam merealisasikan kelestarian melalui pengangkutan, binaan bangunan dan saliran (MSMA)",
+        "Nilai dan etika ialah teras modal insan profesional; kod etika dikawal selia oleh BEM dan MBOT",
+        "AKKP 1994 diwartakan 24 Februari 1994; majikan dan pekerja berkongsi tanggungjawab KKP di tapak bina",
+        "Empat faktor kemalangan: persekitaran tempat kerja, pengangkutan dan alat angkat, jentera serta perancah",
+        "HIRARC: mengenal pasti hazard, menaksir risiko, mengawal risiko dan mendokumenkan keseluruhan proses",
+        "Risiko = Kemungkinan × Keterukan; nilai 15–25 Tinggi, 5–12 Sederhana dan 1–4 Rendah",
+        "CITP 2015 hingga 2020 merangkumi 18 inisiatif daripada empat teras termasuk kelestarian alam sekitar dan produktiviti"
+      ]
+    },
+    {
+      "title": "Rumus & Formula",
+      "nodes": [
+        "Risiko = Kemungkinan × Keterukan",
+        "Risiko relatif = L × S, dengan L = kemungkinan (1 hingga 5) dan S = keterukan (1 hingga 5), nilai maksimum 25",
+        "Kemungkinan (L): paling mungkin 5, mungkin 4, dapat dijangka 3, jarang-jarang sekali 2, tidak dapat dijangka 1",
+        "Keterukan (S): malapetaka 5, fatal 4, serius 3, ringan 2, sedikit sahaja 1",
+        "Nilai risiko relatif: 15–25 Tinggi, 5–12 Sederhana, 1–4 Rendah",
+        "Had nilai tender kontraktor: G1 RM200 000 ke bawah; G2 hingga RM500 000; G4 hingga RM3 000 000; G7 RM10 000 001 ke atas",
+        "Jawatankuasa Keselamatan dan Kesihatan wajib bagi tapak bina dengan 40 orang pekerja atau lebih (Seksyen 30 AKKP)",
+        "PPE wajib bagi kerja di bahagian bangunan yang tinggi melebihi dua meter",
+        "BIM menjimatkan kira-kira 15% hingga 20% masa bagi merancang dan mereka bentuk",
+        "Pengangkutan awam: kira-kira 32% di Malaysia berbanding melebihi 70% di Jepun dan negara Eropah"
+      ]
+    },
+    {
+      "title": "Teknik Penyelesaian",
+      "nodes": [
+        "HIRARC: lengkapkan borang, rekod pasukan, kenal pasti aktiviti, hazard dan kesan, serta rekod kawalan sedia ada",
+        "Tentukan L daripada Jadual 1.5 dan S daripada Jadual 1.6 bagi setiap hazard, kemudian tetapkan risiko dari Matriks Risiko",
+        "Sarankan langkah kawalan mengikut nilai risiko dan tetapkan pelaksana, tarikh serta status tindakan susulan",
+        "Ulang pusingan HIRARC selepas kawalan dilaksanakan dan semak semula setiap tiga tahun atau apabila proses berubah",
+        "Kawalan hazard: kawal pada puncanya (kawalan kejuruteraan), kemudian sepanjang laluannya, dan PPE sebagai langkah terakhir",
+        "Risiko Tinggi: ambil tindakan segera dan dokumentasikan dalam borang penaksiran risiko termasuk tarikh siap",
+        "Laporan status risiko pada setiap mesyuarat projek; Laporan Akhir Risiko dalam dua minggu selepas projek diserahkan",
+        "Polisi keselamatan: dokumen bertulis pengurusan tertinggi yang menggariskan tanggungjawab majikan dan pekerja di tapak bina",
+        "Pemeriksaan tapak oleh SHO atau SSS mengenal pasti keadaan selamat; latihan kerja ulangan memahirkan pekerja mengurangkan kemalangan"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "AKKP 1994 diwartakan 24 Februari 1994 (Akta 514); NIOSH ditubuhkan pada 1 Disember 1992",
+        "546 pekerja pembinaan maut dalam lima tahun sejak 2012; 160 kematian pada 2016, tertinggi sejak 1999",
+        "Jatuh dari tempat tinggi: lebih 40 000 kecederaan dan kematian dilaporkan di seluruh dunia, 33% membawa maut",
+        "Faktor kemalangan CIDB 2018: persekitaran 32.3%, pengangkutan dan alat angkat 23.3%, jentera 7.5%, perancah 6.4%",
+        "BIM diperkenalkan tahun 2009 dan menjimatkan 15% hingga 20% masa perancangan; projek RM100 juta ke atas menggunakan tahap 2 BIM pada 2019",
+        "DTHN dilancarkan Julai 2009; GreenRE diperkenalkan REHDA sebagai standard penilaian teknologi hijau hartanah",
+        "MSMA menggantikan Tatacara Reka Bentuk Perparitan Bandar 1975 dan mengawal pelepasan air melalui kolam takungan",
+        "Hazard terbahagi tiga kumpulan: kesihatan, keselamatan dan alam sekitar; SHO boleh menghentikan operasi tapak bina",
+        "Pengguna pengangkutan awam: kira-kira 32% di Malaysia, melebihi 70% di Jepun dan negara Eropah",
+        "Etika berasal daripada perkataan Greek ethos (character); kod etika BEM dan MBOT mengawal tingkah laku ahli"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Kejuruteraan awam — perancangan, reka bentuk, pembinaan dan penyelenggaraan kemudahan serta keselesaan pengguna",
+        "Klien — pemilik projek pembinaan yang menyediakan peruntukan kewangan, idea dan konsep projek",
+        "Perunding — pasukan teknikal profesional yang mewakili klien dan menyediakan reka bentuk serta spesifikasi",
+        "Kontraktor — syarikat yang melaksanakan projek dengan menyediakan pekerja, bahan, peralatan dan subkontraktor",
+        "Institusi kewangan — bank tempatan berdaftar dengan Bank Negara Malaysia yang menyediakan pinjaman dan jaminan kepada kontraktor",
+        "Pihak berkuasa — jabatan dan agensi kerajaan yang meluluskan permohonan, pelan projek dan CCC",
+        "Kelestarian — keadaan tidak berubah-ubah, kekal dan tetap; paradigma pembangunan yang seimbang antara generasi",
+        "Teknologi hijau — pembangunan dan aplikasi produk, peralatan atau sistem yang mesra alam serta menjimatkan sumber",
+        "BIM — Model Maklumat Bangunan, teknologi perancangan dan reka bentuk berasaskan model 3D berpangkalan objek",
+        "DTHN — Dasar Teknologi Hijau Negara yang dilancarkan Julai 2009 dengan empat tunggak",
+        "Etika — panduan tenaga kerja profesional untuk membina dan mempertahankan integriti, kejujuran dan maruah",
+        "Kod etika — kenyataan peraturan perihal apa yang perlu dibuat dan dihindarkan oleh ahli sesebuah profesion",
+        "AKKP 1994 — Akta Keselamatan dan Kesihatan Pekerjaan yang diwartakan pada 24 Februari 1994",
+        "HIRARC — pengenalpastian hazard, penaksiran risiko dan kawalan risiko di tempat kerja",
+        "Hazard — punca atau keadaan berpotensi mendatangkan mudarat kepada manusia, harta atau alam sekitar",
+        "Risiko — kemungkinan berlakunya sesuatu perkara buruk kesan daripada pelaksanaan sesuatu tindakan"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Nyatakan definisi kejuruteraan awam.",
+        "Namakan lima bidang dalam kejuruteraan awam.",
+        "Bandingkan peranan di antara klien, perunding dengan kontraktor.",
+        "Bincangkan peranan pihak berkuasa dalam projek pembinaan kejuruteraan awam.",
+        "Bandingkan antara kelestarian dengan teknologi hijau dalam kejuruteraan awam.",
+        "Bahaskan peranan kejuruteraan awam dalam memenuhi tuntutan aspek kelestarian dan teknologi hijau.",
+        "Huraikan sejauh manakah kejuruteraan awam memberikan sumbangan dalam pembangunan negara.",
+        "Bincangkan kepentingan nilai dan etika dalam pembinaan kejuruteraan awam.",
+        "Huraikan peranan Akta Keselamatan dan Kesihatan Pekerjaan (AKKP) 1994 dalam industri pembinaan.",
+        "Huraikan kepentingan HIRARC dalam pengurusan risiko di tapak bina."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Definisi: perancangan, reka bentuk, pembinaan, penyelenggaraan kemudahan sambil pelihara alam sekitar",
+          "Sembilan bidang: struktur, alam sekitar, geomatik, bahan, pengangkutan, geoteknikal, pembinaan, pantai, sumber air",
+          "Enam pihak projek: klien, perunding, institusi kewangan, pihak berkuasa, kontraktor, pembekal bahan",
+          "Kontraktor CIDB gred G1 hingga G7 menentukan had nilai tender",
+          "Kelestarian: keseimbangan tenaga, persekitaran, ekonomi dan sosial; teknologi hijau mesra alam",
+          "Inisiatif hijau: GreenRE (REHDA), BIM sejak 2009, DTHN Julai 2009",
+          "Nilai dan etika ialah teras modal insan; kod etika dikawal BEM dan MBOT",
+          "AKKP 1994: majikan dan pekerja berkongsi tanggungjawab KKP di tapak bina",
+          "HIRARC: kenal pasti hazard, taksir risiko, kawal risiko, dokumentasi"
+        ]
+      },
+      {
+        "title": "Rumus & Formula",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "Risiko = Kemungkinan × Keterukan",
+          "Risiko relatif = L × S, L 1–5, S 1–5, maksimum 25",
+          "L: paling mungkin 5 hingga tidak dapat dijangka 1",
+          "S: malapetaka 5 hingga sedikit sahaja 1",
+          "Risiko relatif: 15–25 Tinggi, 5–12 Sederhana, 1–4 Rendah",
+          "G1 RM200 000 ke bawah; G7 RM10 000 001 ke atas",
+          "Jawatankuasa KKP wajib bagi tapak 40 pekerja atau lebih",
+          "PPE wajib untuk kerja melebihi dua meter tinggi",
+          "BIM jimat 15% hingga 20% masa perancangan"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Teknik Penyelesaian",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Isi borang HIRARC: aktiviti, hazard, kesan, kawalan sedia ada",
+          "Tentukan L dan S, kemudian tetapkan risiko dari Matriks Risiko",
+          "Sarankan langkah kawalan serta laksana, tarikh dan status susulan",
+          "Kawal pada puncanya (kejuruteraan), PPE ialah langkah terakhir",
+          "Risiko Tinggi: tindakan segera dan dokumentasi dalam borang",
+          "Ulang pusingan HIRARC; semak setiap tiga tahun",
+          "Laporan status setiap mesyuarat; laporan akhir dua minggu selepas serah"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "AKKP diwartakan 24 Februari 1994; NIOSH 1 Disember 1992",
+          "546 pekerja maut sejak 2012; 160 pada 2016, 81 pada 2018",
+          "Jatuh tempat tinggi: lebih 40 000 kes dunia, 33% maut",
+          "Faktor kemalangan: persekitaran 32.3%, alat angkat 23.3%",
+          "BIM sejak 2009; projek RM100 juta ke atas tahap 2 BIM (2019)",
+          "DTHN Julai 2009; GreenRE oleh REHDA",
+          "MSMA menggantikan Tatacara Reka Bentuk Perparitan Bandar 1975",
+          "Pengangkutan awam: 32% Malaysia, lebih 70% Jepun dan Eropah"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Kejuruteraan awam — perancangan, reka bentuk, pembinaan, penyelenggaraan kemudahan",
+          "Klien — pemilik projek yang menyediakan peruntukan kewangan",
+          "Perunding — pasukan teknikal profesional yang mewakili klien",
+          "Kontraktor — syarikat pelaksana projek dengan pekerja dan peralatan",
+          "Pihak berkuasa — jabatan kerajaan yang meluluskan pelan dan projek",
+          "Kelestarian — keadaan kekal dan tetap; pembangunan seimbang",
+          "Teknologi hijau — produk atau sistem mesra alam dan jimat sumber",
+          "BIM — Model Maklumat Bangunan berasaskan model 3D objek",
+          "Etika — panduan integriti, kejujuran dan maruah profesion",
+          "Kod etika — peraturan perihal yang perlu dibuat dan dihindarkan",
+          "AKKP 1994 — akta keselamatan dan kesihatan pekerjaan",
+          "HIRARC — pengenalpastian hazard, penaksiran dan kawalan risiko",
+          "Hazard — punca berpotensi mendatangkan mudarat",
+          "Risiko — kemungkinan berlakunya perkara buruk sesuatu tindakan"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Nyatakan definisi kejuruteraan awam.",
+          "Namakan lima bidang dalam kejuruteraan awam.",
+          "Bandingkan peranan klien, perunding dengan kontraktor.",
+          "Bincangkan peranan pihak berkuasa dalam projek pembinaan.",
+          "Bandingkan kelestarian dengan teknologi hijau.",
+          "Bahaskan peranan kejuruteraan awam dalam kelestarian.",
+          "Huraikan sumbangan kejuruteraan awam dalam pembangunan negara.",
+          "Bincangkan kepentingan nilai dan etika dalam pembinaan.",
+          "Huraikan peranan AKKP 1994 dalam industri pembinaan.",
+          "Huraikan kepentingan HIRARC dalam pengurusan risiko."
+        ]
+      }
+    ]
+  ]
+}

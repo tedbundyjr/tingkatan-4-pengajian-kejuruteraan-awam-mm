@@ -1,0 +1,495 @@
+{
+  "chapter": 3,
+  "slug": "bab-03-pembinaan-bangunan",
+  "title": "Pembinaan Bangunan",
+  "subject": "Pengajian Kejuruteraan Awam Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Pengajian Kejuruteraan Awam Tingkatan 4 (KPM)",
+  "root_title": "BAB 3: PEMBINAAN BANGUNAN",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "3.1",
+      "title": "Penyiasatan Tapak",
+      "subtopics": [
+        {
+          "code": "3.1.1",
+          "title": "Kepentingan Penyiasatan Tapak",
+          "nodes": [
+            "Penyiasatan tapak secukupnya penting dilakukan sebelum sesuatu projek pembinaan dijalankan",
+            "Penyiasatan tapak ialah sebahagian kerja pemeriksaan tanah yang amat penting dalam kejuruteraan geoteknikal",
+            "Definisi BS 5930:1981: site exploration, testing of material, assessment of result and general evaluation of the site",
+            "Merangkumi kerja peninjauan, pemerhatian, pengujian in-situ, pengambilan sampel dan penentuan profil tanah",
+            "Menilai tapak bina: menilai kesesuaian tapak bina secara keseluruhan bagi projek yang dicadangkan",
+            "Menyediakan reka bentuk binaan yang selamat serta merancang kaedah pembinaan yang terbaik",
+            "Meramal masalah: menyediakan langkah-langkah berkesan terhadap masalah yang timbul semasa pembinaan",
+            "Menentukan alternatif tapak bina yang paling sesuai jika terdapat lebih daripada satu tapak cadangan",
+            "Memperoleh sampel tanah dan batuan untuk pengelasan dan menentukan parameter tanah di makmal",
+            "Mengenal pasti keadaan air bumi bagi menilai ciri tanah dan mengesan masalah semasa pengorekan",
+            "Sudut info: penyiasatan tapak penting untuk memastikan kos reka bentuk dan pembinaan terkawal"
+          ]
+        },
+        {
+          "code": "3.1.2",
+          "title": "Keupayaan Galas Tanah dan Kandungan Lembapan Tanah",
+          "nodes": [
+            "Dua ujian kekuatan tanah: ujian keupayaan galas tanah (KGT) dan ujian kandungan lembapan tanah",
+            "Keupayaan galas tanah: kemampuan tanah menanggung beban atau purata tekanan antara asas dan tanah tanpa kegagalan ricih",
+            "Dua kaedah ujian KGT: ujian penusukan piawai (SPT) untuk asas dalam dan ujian proba mackintosh untuk asas cetek",
+            "Ujian proba mackintosh memberi maklumat awal yang cepat, mudah dan murah walaupun dapatan kurang tepat",
+            "Peralatan proba mackintosh: rod besi 1.2 m (garis pusat 12.5 mm), kon keluli 25 mm, set penukul dan penarik rod",
+            "Prosedur: hentaman pada setiap sela 0.3 m sehingga 400 hentaman bagi sela 0.3 m atau kedalaman 15 m",
+            "Contoh Jadual 3.1: hentaman bertokok 133, 230, 316 sehingga 2369 pada kedalaman 4.4 m",
+            "Lapisan AB: (990 – 0) ÷ 10 sela = 99 hentaman/0.3 m, KGT daripada graf piawai ialah 400 kN/m²",
+            "Lapisan BC: 629 ÷ 3 = 209.67 dan lapisan CD: 750 ÷ 1.67 = 449 hentaman/0.3 m, kedua-duanya melebihi 500 kN/m²",
+            "Kandungan lembapan: ujian speedy dijalankan terus di tapak dengan keputusan cepat, ujian ketuhar di makmal dan tepat",
+            "Ujian speedy: % = x/(1 – x/100); bacaan 16, 14, 12 → 19.05%, 16.28%, 13.64%, purata 16.32% ≈ 16%",
+            "Ujian ketuhar: keringkan pada 105–110°C selama 24 jam; % = (W2 – W3)/(W3 – W1) × 100, purata 23.00%"
+          ]
+        },
+        {
+          "code": "3.1.3",
+          "title": "Analisis Dapatan Ujian Keupayaan Galas Tanah dan Ujian Kandungan Lembapan Tanah",
+          "nodes": [
+            "Nilai KGT penting agar tanah mampu menanggung beban dipindahkan daripada struktur ke asas dan lapisan bawah",
+            "Data ujian KGT digunakan untuk mereka bentuk asas agar stabil dan mampu menanggung beban",
+            "Kandungan lembapan tinggi menunjukkan banyak kandungan air dalam tanah",
+            "Kandungan lembapan tinggi menandakan wujud tekanan air liang yang tinggi",
+            "Kandungan lembapan tinggi menandakan banyak lompang yang wujud dalam tanah",
+            "Air yang berlebihan menyebabkan ikatan antara zarah tanah menjadi longgar",
+            "Ikatan zarah longgar seterusnya merendahkan nilai keupayaan galas tanah",
+            "Langkah mengurangkan kandungan lembapan perlu dilakukan iaitu dengan mengeluarkan air dari tanah",
+            "Hubungan Jadual 3.4: makin tinggi nilai kandungan lembapan, makin rendah nilai keupayaan galas tanah"
+          ]
+        },
+        {
+          "code": "3.1.4",
+          "title": "Perkaitan Keupayaan Galas Tanah dengan Faktor Kekuatan Tanah",
+          "nodes": [
+            "Tanah yang kuat sudah pasti mempunyai nilai keupayaan galas yang tinggi",
+            "Lima faktor mempengaruhi kekuatan tanah (Rajah 3.4)",
+            "Kandungan udara: kekuatan zarah tanah menjadi lemah, keupayaan galas rendah dan mudah mendap apabila dibebani",
+            "Air dan udara memenuhi ruang antara zarah tanah, manakala udara dalam lompang tidak sekata",
+            "Kandungan lembapan: tanah berair tinggi bersifat lembut dan mempunyai keupayaan galas serta kekuatan rendah",
+            "Tekanan air liang: air dalam lompang mewujudkan tekanan hidrostatik pada dinding zarah tanah",
+            "Tekanan air liang yang meningkat melemahkan ikatan antara zarah dan mengurangkan keupayaan galas tanah",
+            "Kandungan bahan organik tinggi membentuk lompang berisi air dan udara lalu keupayaan galas rendah dan mudah mampat",
+            "Tekanan sekeliling ialah tekanan sisi semula jadi dalam tanah yang bertindak secara mengufuk (σ3')",
+            "Tegasan ricih berlaku apabila tekanan paksi melebihi tekanan sekeliling (σ1' > σ3'); tegasan ricih kenaan melebihi tegasan ricih tanah menyebabkan kegagalan ricih dan melemahkan kekuatan"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3.2",
+      "title": "Proses Pembinaan",
+      "subtopics": [
+        {
+          "code": "3.2.1",
+          "title": "Peringkat dalam Proses Pembinaan",
+          "nodes": [
+            "Proses pembinaan terbahagi kepada lima peringkat: perancangan, analisis dan reka bentuk, pengurusan, pembinaan dan penyerahan",
+            "Peringkat perancangan: klien berhasrat merancang projek, perunding dilantik menghasilkan lukisan konsep dan anggaran kos awal",
+            "Perunding yang dilantik: juruukur tanah, juruukur bahan, jurutera awam, elektrik, mekanikal dan arkitek",
+            "Kajian kemungkinan: memastikan kesesuaian projek dari aspek kejuruteraan, ekonomi dan penilaian alam sekitar (EIA)",
+            "Peruntukan kewangan oleh klien: wang sendiri, pinjaman institusi kewangan atau kombinasi keduanya",
+            "Peringkat analisis dan reka bentuk: tiga jenis reka bentuk iaitu bangunan, struktur dan infrastruktur",
+            "Analisis struktur menentukan daya momen dan daya ricih yang bertindak ke atas rasuk, tiang dan lantai",
+            "Spesifikasi kerja menerangkan bahan, jenis, saiz dan gred yang digunakan, dimasukkan ke dalam dokumen tender",
+            "Lima jenis tender: terbuka, terhad, prakelayakan, terpilih dan perundingan; aspek utama ialah tempoh, kos dan kualiti",
+            "Peringkat pembinaan: persediaan membina, kerja tanah, pembinaan substruktur dan pembinaan superstruktur",
+            "Substruktur: 15 langkah daripada memasang pancang sehingga menimbus sepenuhnya substruktur dengan tanah asal",
+            "Penyerahan: CCC menggantikan CF, melengkapkan 21 borang G1–G21 dan menahan 10% bayaran sehingga Tempoh Tanggungan Kecacatan tamat"
+          ]
+        },
+        {
+          "code": "3.2.2",
+          "title": "Kepentingan Penerapan Elemen Lestari dalam Pembinaan",
+          "nodes": [
+            "Pembinaan lestari amat mementingkan elemen alam sekitar, sosial dan ekonomi",
+            "Matlamat: pembangunan ekonomi untuk kesejahteraan manusia, penggunaan sumber bijaksana dan pemuliharaan alam sekitar",
+            "Kesedaran alam sekitar menjamin projek pembinaan mengurangkan kesan negatif terhadap alam sekitar",
+            "Isu kelestarian alam sekitar: penggunaan tanah, pemilihan bahan binaan, penggunaan tenaga dan air yang efisien",
+            "Isu lain: meminimumkan sisa, pengawalan pencemaran, biodiversiti, ekologi dan pengangkutan",
+            "Kelestarian alam sekitar mesti dipelihara supaya menjadi warisan generasi akan datang",
+            "Ekonomi: penggunaan sumber semula jadi secara berhemah demi meningkatkan kualiti kehidupan",
+            "Sosial: mewujudkan komuniti sejahtera yang selesa, selamat dan mampu meneruskan kehidupan merentas generasi",
+            "Faktor sosial membina generasi yang peka, mahir dan menghargai kelestarian demi keseimbangan generasi akan datang"
+          ]
+        },
+        {
+          "code": "3.2.3",
+          "title": "Strategi Menggalakkan Pelaksanaan Amalan Pembinaan Lestari",
+          "nodes": [
+            "Enam strategi: kesedaran prapembinaan, tapak bina, organisasi, pendidikan, media massa dan undang-undang",
+            "Prapembinaan: meminimumkan kemusnahan alam sekitar dan sumber serta menjana informasi kelestarian",
+            "Pendedahan dan pengetahuan pekerja penting bagi isu seperti penebangan pokok dan kerja tanah",
+            "Tapak bina: pasukan projek perlu tahu kaedah pembinaan hijau, teknologi pembinaan dan bahan binaan yang digunakan",
+            "Contoh di tapak: penggunaan bahan binaan mesra alam dan sistem pengurusan sisa binaan yang efisien",
+            "Organisasi: kesedaran pada peringkat perancangan mengoptimumkan potensi projek dan tanggungjawab setiap pihak",
+            "Pendidikan: didik masyarakat atas keseimbangan ekonomi, sosial dan alam sekitar, contohnya mata pelajaran RBT",
+            "Media massa mempunyai tiga fungsi: pemberi maklumat, medium langsung dan pendidik masyarakat",
+            "Undang-undang: agensi penguat kuasa perlu tegas, contohnya tindakan terhadap pelanggaran Akta Kualiti Alam Sekeliling 1974",
+            "Peningkatan kefahaman dan kesedaran alam sekitar ialah dua elemen penting dalam pembinaan lestari"
+          ]
+        },
+        {
+          "code": "3.2.4",
+          "title": "Konsep Pembinaan Secara Konvensional dan Konsep Amalan Pembinaan Lestari",
+          "nodes": [
+            "Kaedah konvensional: kerja dibuat di tapak bina termasuk pemasangan kotak acuan, tetulang dan konkrit",
+            "Konkrit bertetulang sebagai kerangka utama, diikuti mengikat batu bata dan diakhiri lepaan simen mortar",
+            "Bancuhan konkrit bagi kaedah konvensional biasanya disediakan di tapak bina",
+            "Enam prinsip pembinaan lestari: minimumkan sumber, maksimumkan guna semula dan guna sumber boleh diperbaharui",
+            "Prinsip lain: melindungi alam semula jadi, mewujudkan persekitaran sihat dan mengejar kualiti persekitaran dibina",
+            "IBS: komponen dibuat di kilang dan dicantumkan menjadi struktur dengan kerja pembinaan in-situ yang minimum",
+            "CIDB menetapkan sasaran minimum 70 skor IBS untuk projek awam melalui pelan hala tuju IBS 2003-2010 dan 2011-2015",
+            "Skor IBS = skor sistem struktur + skor sistem dinding + skor kaedah pembinaan lain",
+            "Lima jenis IBS: kerangka panel konkrit pratuang, kerangka keluli, kerangka kayu prasiap, acuan keluli dan blok pratuang",
+            "Insentif penggunaan IBS: kelulusan segera (green lane) pelan pembangunan dan pengecualian levi CIDB",
+            "Pembinaan lestari: sisa sedikit, jimat masa pembinaan sehingga 75%, kos lebih murah dan kualiti dihasilkan di kilang",
+            "Konvensional: sisa banyak, tempoh lebih panjang, kos lebih tinggi, kualiti tidak dijamin dan memerlukan ramai pekerja"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3.3",
+      "title": "Taksiran",
+      "subtopics": [
+        {
+          "code": "3.3.1",
+          "title": "Kaedah dan Unit Pengukuran Pembinaan Substruktur",
+          "nodes": [
+            "Pengukuran: menentu dan mengira kuantiti kerja dan bahan daripada lukisan kerja ke dalam borang ukur kuantiti",
+            "Kaedah linear: item diukur secara linear seperti paip dan bebendul jalan, unit meter (m)",
+            "Kaedah keluasan: permukaan turapan, lepaan, dinding bata dan lapisan kedap, unit meter persegi (m²)",
+            "Kaedah isi padu: penggalian tanah untuk asas dan konkrit rasuk, lantai, tiang, unit meter padu (m³)",
+            "Kaedah berat: tetulang keluli yang dipasang dalam konkrit bertetulang, unit kilogram atau tan metrik (kg/tan)",
+            "Kaedah bilangan: soket lampu, poin kipas, pintu, tingkap dan konkrit siap tuang, unit bilangan (bil)",
+            "Lima kaedah taksiran: isi padu, keluasan lantai, penilaian unit, kuantiti nilai hampir dan senarai kuantiti",
+            "Isi padu: panjang × lebar × tinggi; darab kadar harga per m³ dengan isi padu bangunan",
+            "Keluasan lantai: panjang × lebar lantai; harga taksiran hanya kerja pembinaan bangunan sahaja",
+            "Penilaian unit: bilangan unit alat kelengkapan (contoh kerusi sekolah) didarab harga satu unit",
+            "Kuantiti nilai hampir: hampir sama dengan senarai kuantiti tetapi kiraan kasar berdasarkan lukisan kerja",
+            "Senarai kuantiti: cara paling tepat; jumlah ukuran item didarab harga unit bagi anggaran jumlah kos projek"
+          ]
+        },
+        {
+          "code": "3.3.2",
+          "title": "Taksiran Substruktur Menggunakan Kaedah Senarai Kuantiti",
+          "nodes": [
+            "Empat langkah: mentafsir lukisan, mengukur dan mengeluarkan kuantiti, mengumpulkan kuantiti serta menganggar kos",
+            "Tiga lukisan projek: lukisan reka bentuk (pelan lantai, keratan, pandangan sisi), struktur dan perkhidmatan",
+            "Lukisan struktur menunjukkan asas, lantai, tiang dan bumbung beserta spesifikasi konkrit serta tetulang",
+            "Lukisan perkhidmatan: sistem bekalan elektrik, air, sanitasi, penyaman udara dan telekomunikasi",
+            "Borang Ukur Kuantiti mempunyai empat ruang: mendarab, ukuran, jumlah dan keterangan kerja",
+            "Mengabstrak: pindahkan ukuran ke Borang Abstrak; contoh 1.1 m dibundarkan kepada 2.0 m",
+            "Contoh asas pad: 900 mm × 900 mm, tunggul tiang 225 mm × 225 mm dan lapisan kedap 50 mm tebal",
+            "Penggalian tanah atas: 17.80 m × 12.30 m = 218.94 m², dibundarkan kepada 219 m²",
+            "Penggalian lubang asas: 10 × 0.90 × 0.90 × 1.20 = 9.72 m³ → 10 m³; lapisan kedap 8.10 m² → 9 m²",
+            "Konkrit asas pad 2.43 m³ → 3 m³; konkrit tunggul tiang 10 × 0.23 × 0.23 × 1.00 = 0.53 m³ → 1 m³",
+            "Borang Senarai Kuantiti: kuantiti didarab dengan kadar kos setiap item, contoh penggalian tanah atas RM10.00/m²",
+            "Anggaran kos membina 10 asas pad sebuah rumah satu tingkat ialah RM3 241.50"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3.4",
+      "title": "Pengurusan Projek",
+      "subtopics": [
+        {
+          "code": "3.4.1",
+          "title": "Kepentingan Pengurusan Projek dalam Pembinaan",
+          "nodes": [
+            "Pengurusan projek: proses keseluruhan perancangan, kawalan dan koordinasi projek dari awal hingga akhir",
+            "Teknik penting: Kaedah Laluan Kritikal (Critical Path Method – CPM) dan PERT (Program Evaluation and Review Technique)",
+            "Tiga komponen utama yang menjamin keberkesanan pengurusan projek: tempoh, kos dan kualiti",
+            "Tempoh: memastikan projek disiapkan dalam tempoh minimum atau lingkungan jangka waktu yang ditetapkan",
+            "Kos: memastikan jumlah kos akhir projek tidak melebihi peruntukan asal",
+            "Kualiti: memastikan projek mengikut spesifikasi dan kualiti ditetapkan demi kepuasan klien",
+            "Kepentingan i: memastikan kerja pembinaan dilaksanakan lancar dan sempurna mengikut perancangan asal",
+            "Kepentingan ii: merancang dan mengawal kos serta mengesan sebarang perubahan terhadap kos",
+            "Kepentingan iii: melaksanakan projek mengikut spesifikasi demi mencapai kualiti pembinaan yang baik",
+            "Kos pembinaan projek dikawal melalui perisian yang menghasilkan S-Curve"
+          ]
+        },
+        {
+          "code": "3.4.2",
+          "title": "Peringkat dalam Pengurusan Projek",
+          "nodes": [
+            "Tiga peringkat: perancangan, penjadualan serta penyeliaan dan pengawalan, menggunakan PERT, CPM atau carta gantt",
+            "Perancangan: menentukan objektif projek dan menyenaraikannya dalam dokumen formal yang dikenali sebagai skop projek",
+            "Struktur pembahagian kerja: kerja awalan, substruktur, superstruktur, perpaipan, elektrik dan kerja luaran",
+            "Penjadualan: menganggarkan jangka masa setiap aktiviti berbanding objektif projek yang ditetapkan",
+            "Jika jadual melebihi masa ditetapkan, kurangkan tempoh dengan menambah tenaga kerja atau kerja lebih masa (overtime)",
+            "Kerja lebih masa menyiapkan projek dengan cepat tetapi menyebabkan kos projek meningkat",
+            "Tujuan penjadualan: hubungkan aktiviti, kenal pasti hubungan sebelumnya, tetapkan jangka masa dan optimumkan sumber",
+            "Penyeliaan dan pengawalan merangkumi pengawalan sumber, kos, kualiti dan peruntukan kewangan",
+            "Tujuan penyeliaan: memastikan semua aktiviti dikenal pasti dan disiapkan dalam masa yang ditetapkan",
+            "Penyeliaan memastikan sumber dikenal pasti dan jadual dikemas kini jika berlaku perubahan projek",
+            "Jurutera bukan sahaja memerlukan kemahiran teknikal, malah kemahiran dalam mengurus projek"
+          ]
+        },
+        {
+          "code": "3.4.3",
+          "title": "Evolusi Pengurusan Projek dalam Pembinaan",
+          "nodes": [
+            "Sebelum tahun 1950-an, projek diuruskan secara ad-hoc menggunakan carta gantt dan alat-alat informal",
+            "Carta gantt dicipta pada tahun 1917; satu carta aktiviti yang dihasilkan secara grafik kaedah menegak atau melintang",
+            "Penggunaan carta gantt bertujuan mengenal pasti masa yang diambil bagi setiap aktiviti pembinaan",
+            "Kelebihan carta gantt: mudah dikendalikan dan mudah difahami dari segi tempoh masa aktiviti",
+            "Kekurangan carta gantt: tidak dapat mewakili perkaitan tugas antara satu sama lain dengan berkesan",
+            "Tahun 1950 merupakan permulaan era pengurusan projek moden dengan teknik sistematik bagi projek kompleks",
+            "CPM: masa setiap aktiviti diketahui; mudah difahami, membantu mengira laluan kritikal dan aktiviti kritikal disiapkan dahulu",
+            "Kekurangan CPM: kesukaran memilih aktiviti yang kritikal dalam projek",
+            "PERT: aktiviti stokastik dengan tempoh tidak pasti; aktiviti dijalankan selari dan mudah dikendalikan",
+            "Pemboleh ubah utama ialah masa; CPM dan PERT ialah teknik penjadualan paling berjaya sehingga hari ini"
+          ]
+        },
+        {
+          "code": "3.4.4",
+          "title": "Prosedur Penyediaan Jadual Projek",
+          "nodes": [
+            "Penjadualan projek yang sempurna ialah perkara terpenting dalam menentukan tarikh siap sesuatu projek",
+            "Pengalaman pengurus projek memainkan peranan penting dalam memastikan ketepatan penjadualan",
+            "Gunakan carta gantt, CPM atau PERT dengan mengambil kira sumber dan aktiviti yang berkaitan",
+            "i. Tentukan projek dan semua aktiviti serta tugasan yang berkaitan",
+            "ii. Bina perhubungan antara aktiviti dengan menentukan aktiviti yang perlu didahulukan",
+            "iii. Lukis rangkaian yang menghubungkan semua aktiviti",
+            "iv. Tentukan masa dan kos yang dijangkakan untuk menyelesaikan setiap aktiviti",
+            "v. Kirakan lintasan yang mengambil masa paling lama dalam rangkaian, iaitu lintasan genting",
+            "vi. Gunakan rangkaian untuk merancang, penjadualan, mengawas dan mengawal projek"
+          ]
+        },
+        {
+          "code": "3.4.5",
+          "title": "Membina Carta Kerja Projek Berdasarkan Proses Pembinaan",
+          "nodes": [
+            "Struktur pembahagian kerja perlu memenuhi kriteria: bahagikan kerja kepada tugas yang boleh diuruskan",
+            "Anggaran masa melengkapkan tugas, tetapkan kebergantungan tugas dan tentukan peranan setiap tugas",
+            "Struktur pembahagian kerja merangkumi tugas, keperluan, hasil, kos, tarikh mula, tarikh tamat dan tempoh kerja",
+            "Kerja awalan: membeli bahan, menyusun atur tapak, memohon bekalan sementara dan kerja penandaan (setting out)",
+            "Kerja substruktur: menggali tapak asas, memasang kotak acuan, lapisan kedap, tetulang dan kerja konkrit",
+            "Kerja superstruktur: membina tiang, rasuk bumbung, bumbung serta kerja bata, melepa, pintu, tingkap dan siling",
+            "Kerja perpaipan, elektrik, kemasan dan kerja luaran melengkapkan carta kerja projek pembinaan",
+            "Langkah penjadualan: tentukan kaedah penjadualan, aktiviti jadual, urutan aktiviti, sumber dan tempoh setiap aktiviti",
+            "Bina jadual urutan logik: susun pecahan komponen aktiviti struktur pembahagian kerja mengikut turutan sepatutnya",
+            "Contoh tempoh: Asas 6 minggu, Kerangka struktur 9, Bumbung 5, Tembok dan lantai 7, Kerja luaran 4",
+            "Anggaran tempoh boleh dibuat melalui Expert Judgement, iaitu bincang dengan yang berpengalaman",
+            "Bina carta gantt berdasarkan maklumat aktiviti serta tempoh kerja yang diperoleh"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Penyiasatan tapak mengumpul maklumat tanah untuk reka bentuk selamat, ekonomi dan mengelak masalah pembinaan",
+        "Keupayaan galas tanah: kemampuan tanah menanggung beban; ujian SPT untuk asas dalam dan proba mackintosh untuk asas cetek",
+        "Kandungan lembapan tanah diuji dengan ujian speedy di tapak (cepat) dan ujian ketuhar di makmal (tepat)",
+        "Kandungan lembapan tinggi → tekanan air liang tinggi dan ikatan zarah longgar → keupayaan galas rendah",
+        "Lima faktor kekuatan tanah: kandungan udara, kandungan lembapan, tekanan air liang, bahan organik dan tekanan sekeliling",
+        "Lima peringkat proses pembinaan: perancangan, analisis dan reka bentuk, pengurusan, pembinaan serta penyerahan",
+        "Pembinaan lestari berpaksikan alam sekitar, sosial dan ekonomi; di Malaysia digalakkan melalui IBS",
+        "Lima jenis tender: terbuka, terhad, prakelayakan, terpilih dan perundingan",
+        "Taksiran oleh juruukur bahan: kos langsung (bahan, upah, loji dan alatan) dan kos tidak langsung (pengurusan dan keuntungan)",
+        "Lima kaedah taksiran: isi padu, keluasan lantai, penilaian unit, kuantiti nilai hampir dan senarai kuantiti",
+        "Senarai kuantiti: mentafsir lukisan → mengukur kuantiti → mengumpulkan kuantiti → menganggar kos; cara paling tepat",
+        "Pengurusan projek: tiga komponen tempoh, kos, kualiti; tiga peringkat perancangan, penjadualan, penyeliaan dan pengawalan",
+        "Teknik penjadualan projek: carta gantt (dicipta 1917), CPM dan PERT"
+      ]
+    },
+    {
+      "title": "Rumus & Formula",
+      "nodes": [
+        "Kandungan lembapan ujian speedy: % = x ÷ (1 – x/100), dengan x ialah bacaan dail meter",
+        "Contoh speedy: bacaan 16, 14, 12 → 19.05%, 16.28%, 13.64%; purata 16.32% ≈ 16%",
+        "Kandungan lembapan ujian ketuhar: % = (W2 – W3) ÷ (W3 – W1) × 100",
+        "Contoh ketuhar: (24.37% + 23.43% + 21.18%) ÷ 3 = 22.99% ≈ 23.00%",
+        "Bilangan hentaman per 0.3 m = jumlah hentaman lapisan ÷ bilangan sela lapisan",
+        "Lapisan AB: 990 ÷ 10 = 99 hentaman/0.3 m → KGT 400 kN/m² daripada graf piawai",
+        "Lapisan BC: 629 ÷ 3 = 209.67 dan lapisan CD: 750 ÷ 1.67 = 449 → kedua-duanya melebihi 500 kN/m²",
+        "Isi padu = panjang × lebar × tinggi; anggaran kasar = kadar harga per m³ × isi padu",
+        "Keluasan lantai = panjang × lebar; anggaran = kadar harga per m² × luas bangunan",
+        "Penilaian unit = bilangan unit × harga bagi satu unit",
+        "Kos pengurusan dan keuntungan biasanya 20%: 10% kos pengurusan + 10% keuntungan ke atas jumlah kos langsung",
+        "Skor IBS = skor untuk sistem struktur + skor untuk sistem dinding + skor untuk kaedah pembinaan lain"
+      ]
+    },
+    {
+      "title": "Teknik Penyelesaian",
+      "nodes": [
+        "Ujian proba mackintosh: hentam setiap sela 0.3 m dan rekod hentaman bertokok sehingga 400 hentaman atau 15 m",
+        "KGT: plot kedalaman lawan hentaman bertokok, lukis garis kecerunan dan bahagikan lapisan tanah",
+        "KGT: kira bilangan hentaman/0.3 m setiap lapisan dan rujuk graf piawai keupayaan galas tanah",
+        "Ujian speedy: timbang sampel, masukkan kalsium karbida dan bebola keluli, goncang 5 saat, baca dail selepas 1 minit",
+        "Ujian ketuhar: timbang W1 dan W2, keringkan 105–110°C selama 24 jam, timbang W3 dan kira kandungan lembapan",
+        "Taksiran senarai kuantiti: tafsir lukisan → ukur dengan Borang Ukur Kuantiti → abstrak → anggar kos",
+        "Bundarkan kuantiti ke nilai yang lebih besar semasa mengabstrak, contoh 1.1 m kepada 2.0 m",
+        "Penjadualan: tentukan aktiviti → bina rangkaian → kira lintasan genting → bina carta gantt atau CPM",
+        "Semak dokumen tender: harga, syarat dan kelas kontraktor sebelum menghantar untuk mengelak penolakan"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "Definisi penyiasatan tapak dirujuk kepada piawaian BS 5930:1981",
+        "Peralatan proba mackintosh: rod besi 1.2 m panjang, garis pusat 12.5 mm dan kon keluli garis pusat 25 mm",
+        "Had ujian proba mackintosh: 400 hentaman bagi sela 0.3 m atau kedalaman penusukan 15 m",
+        "Ujian ketuhar menggunakan suhu 105–110°C selama 24 jam",
+        "Kos bahan menyumbang 40% hingga 60% daripada keseluruhan kos projek",
+        "Kadar upah 2019: penerap bata mahir RM92/hari (Selangor) berbanding RM108.60 (Sarawak); tidak mahir RM68.50 vs RM77.00",
+        "Pembinaan lestari menjimatkan tempoh pembinaan sehingga 75% berbanding kaedah konvensional",
+        "Sasaran minimum 70 skor IBS untuk projek awam; insentif green lane dan pengecualian levi CIDB",
+        "CCC menggantikan CF dan memerlukan 21 borang G1 hingga G21; penahanan bayaran 10% sehingga Tempoh Tanggungan Kecacatan tamat",
+        "Carta gantt dicipta pada tahun 1917 dan era pengurusan projek moden bermula pada tahun 1950"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Penyiasatan tapak — kerja pemeriksaan tanah untuk menghasilkan reka bentuk binaan yang selamat dan ekonomi",
+        "Keupayaan galas tanah (KGT) — kemampuan tanah menanggung beban tanpa berlakunya kegagalan ricih",
+        "Ujian proba mackintosh — ujian anggar keupayaan galas tanah yang cepat, mudah dan murah di tapak bina",
+        "Ujian penusukan piawai (SPT) — ujian keupayaan galas tanah bagi tujuan reka bentuk asas dalam",
+        "Kandungan lembapan tanah — peratusan air dalam tanah yang menentukan sifat dan tingkah laku tanah",
+        "Tekanan air liang — tekanan hidrostatik air dalam lompang pada dinding zarah tanah",
+        "Substruktur — bahagian struktur binaan yang terletak di bawah aras permukaan bumi",
+        "Superstruktur — semua bahagian struktur yang terletak di atas substruktur atau di atas aras bumi",
+        "Pembinaan lestari — pembinaan yang mengimbangi alam sekitar, sosial dan ekonomi sepanjang projek",
+        "IBS (Sistem Pembinaan Industri) — sistem yang komponennya dibuat di kilang dan dicantumkan di tapak",
+        "Taksiran — proses menganggar kos sesebuah projek pembinaan yang disediakan oleh juruukur bahan",
+        "Senarai kuantiti — kaedah taksiran paling tepat: kuantiti diukur tepat didarab harga unit",
+        "Borang Ukur Kuantiti — borang dengan ruang mendarab, ruang ukuran, ruang jumlah dan ruang keterangan kerja",
+        "Tender — tawaran harga kontraktor untuk melaksanakan projek mengikut dokumen tender",
+        "Pengurusan projek — perancangan, kawalan dan koordinasi projek pembinaan dari awal hingga akhir",
+        "Lintasan genting — lintasan dalam rangkaian yang mengambil masa paling lama untuk disiapkan"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Jelaskan keperluan terhadap penyiasatan tapak dan kesannya jika tidak dijalankan.",
+        "Huraikan perkaitan antara nilai keupayaan galas tanah dengan kekuatan tanah.",
+        "Huraikan kelebihan pembinaan lestari berbanding dengan kaedah konvensional.",
+        "Jelaskan kelebihan senarai kuantiti berbanding kaedah lain dalam penyediaan taksiran.",
+        "Konsep asas pengurusan projek memastikan tempoh, kos dan kualiti tercapai. Jelaskan.",
+        "Pengurusan projek mempunyai tiga fasa utama. Huraikan dan berikan contoh bagi setiap fasa.",
+        "Senaraikan lima peringkat proses pembinaan dan terangkan setiap peringkat secara ringkas.",
+        "Bandingkan ujian speedy dengan ujian ketuhar dalam menentukan kandungan lembapan tanah.",
+        "Terangkan langkah mengira nilai keupayaan galas tanah daripada hasil ujian proba mackintosh.",
+        "Apakah itu CCC dan berapa bilangan borang yang perlu dilengkapkan untuk mendapatkannya?"
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Penyiasatan tapak: maklumat tanah untuk reka bentuk selamat, ekonomi dan lancar",
+          "KGT = kemampuan tanah menanggung beban; ujian SPT (asas dalam), proba mackintosh (asas cetek)",
+          "Lembapan: ujian speedy di tapak (cepat), ujian ketuhar di makmal (tepat)",
+          "Lembapan tinggi → tekanan air liang tinggi → ikatan zarah longgar → KGT rendah",
+          "5 faktor kekuatan tanah: udara, lembapan, air liang, bahan organik, tekanan sekeliling",
+          "5 peringkat pembinaan: perancangan, analisis/reka bentuk, pengurusan, pembinaan, penyerahan",
+          "Lestari berpaksikan alam sekitar, sosial, ekonomi; digalakkan melalui IBS",
+          "5 kaedah taksiran: isi padu, keluasan lantai, penilaian unit, nilai hampir, senarai kuantiti",
+          "Pengurusan projek: komponen tempoh, kos, kualiti; peringkat perancangan, penjadualan, penyeliaan"
+        ]
+      },
+      {
+        "title": "Rumus & Formula",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "Speedy: % = x/(1 – x/100); purata bacaan 16, 14, 12 → 16.32% ≈ 16%",
+          "Ketuhar: % = (W2 – W3)/(W3 – W1) × 100; purata 22.99% ≈ 23%",
+          "Hentaman/0.3 m = jumlah hentaman lapisan ÷ bilangan sela",
+          "Lapisan AB: 990 ÷ 10 = 99 → KGT 400 kN/m²",
+          "Lapisan BC: 629 ÷ 3 = 209.67; CD: 750 ÷ 1.67 = 449 → > 500 kN/m²",
+          "Isi padu = panjang × lebar × tinggi; anggaran = kadar harga/m³ × isi padu",
+          "Keluasan lantai = panjang × lebar; penilaian unit = bilangan unit × harga unit",
+          "Kos pengurusan dan keuntungan biasanya 20% (10% + 10%)",
+          "Skor IBS = skor sistem struktur + skor sistem dinding + skor kaedah lain"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Teknik Penyelesaian",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Proba mackintosh: hentam setiap sela 0.3 m sehingga 400 hentaman atau 15 m",
+          "Plot kedalaman vs hentaman bertokok → garis kecerunan → bahagi lapisan tanah",
+          "Kira hentaman/0.3 m setiap lapisan → rujuk graf piawai KGT",
+          "Speedy: timbang sampel, kalsium karbida, bebola keluli, goncang 5 saat, baca dail",
+          "Ketuhar: timbang W1, W2 → keringkan 105–110°C, 24 jam → timbang W3",
+          "Senarai kuantiti: tafsir lukisan → Borang Ukur Kuantiti → abstrak → anggar kos",
+          "Bundarkan kuantiti ke nilai lebih besar (1.1 m → 2.0 m) semasa mengabstrak",
+          "Penjadualan: aktiviti → rangkaian → lintasan genting → carta gantt/CPM"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "Definisi penyiasatan tapak: BS 5930:1981",
+          "Rod proba: 1.2 m panjang, 12.5 mm; kon keluli 25 mm",
+          "Had proba mackintosh: 400 hentaman/0.3 m atau 15 m kedalaman",
+          "Ujian ketuhar: 105–110°C selama 24 jam",
+          "Kos bahan = 40%–60% daripada keseluruhan kos projek",
+          "Lestari jimat masa pembinaan sehingga 75%",
+          "Sasaran minimum 70 skor IBS untuk projek awam",
+          "CCC menggantikan CF; 21 borang G1–G21; tahanan bayaran 10%",
+          "Carta gantt dicipta 1917; era pengurusan projek moden 1950"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Penyiasatan tapak — pemeriksaan tanah untuk reka bentuk selamat dan ekonomi",
+          "Keupayaan galas tanah — kemampuan tanah menanggung beban tanpa kegagalan ricih",
+          "Proba mackintosh — ujian anggar KGT yang cepat, mudah dan murah di tapak",
+          "Ujian SPT — ujian KGT bagi reka bentuk asas dalam",
+          "Kandungan lembapan — peratusan air dalam tanah yang menentukan tingkah lakunya",
+          "Tekanan air liang — tekanan hidrostatik air dalam lompang pada dinding zarah",
+          "Substruktur — struktur binaan di bawah aras permukaan bumi",
+          "Superstruktur — struktur binaan di atas substruktur",
+          "Pembinaan lestari — pembinaan seimbang dari aspek alam sekitar, sosial dan ekonomi",
+          "IBS — komponen dibuat di kilang dan dicantumkan dengan kerja in-situ minimum",
+          "Taksiran — proses menganggar kos projek oleh juruukur bahan",
+          "Senarai kuantiti — kaedah taksiran paling tepat: kuantiti tepat × harga unit",
+          "Tender — tawaran harga kontraktor mengikut dokumen tender",
+          "Lintasan genting — lintasan rangkaian yang mengambil masa paling lama"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Jelaskan keperluan penyiasatan tapak dan kesannya jika tidak dijalankan.",
+          "Huraikan perkaitan keupayaan galas tanah dengan kekuatan tanah.",
+          "Bandingkan kelebihan pembinaan lestari dengan kaedah konvensional.",
+          "Jelaskan kelebihan senarai kuantiti berbanding kaedah taksiran lain.",
+          "Bagaimana komponen tempoh, kos dan kualiti dipastikan tercapai?",
+          "Huraikan tiga fasa pengurusan projek dengan contoh bagi setiap fasa.",
+          "Senaraikan dan terangkan lima peringkat proses pembinaan.",
+          "Bandingkan ujian speedy dengan ujian ketuhar bagi kandungan lembapan."
+        ]
+      }
+    ]
+  ]
+}

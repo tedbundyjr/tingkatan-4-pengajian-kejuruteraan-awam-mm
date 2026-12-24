@@ -1,0 +1,501 @@
+{
+  "chapter": 2,
+  "slug": "bab-02-bahan-dan-struktur-binaan",
+  "title": "Bahan dan Struktur Binaan",
+  "subject": "Pengajian Kejuruteraan Awam Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Pengajian Kejuruteraan Awam Tingkatan 4 (KPM)",
+  "root_title": "BAB 2: BAHAN DAN STRUKTUR BINAAN",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "2.1",
+      "title": "Bahan Binaan",
+      "subtopics": [
+        {
+          "code": "2.1.1",
+          "title": "Jenis, Sifat dan Kegunaan Bahan Binaan",
+          "nodes": [
+            "Antara bahan binaan utama ialah kayu, keluli, konkrit dan bata; ciri dan sifatnya perlu diketahui agar sesuai kepenggunaannya",
+            "Simbol lazim: E modulus keanjalan, σ tegasan, ε terikan, P daya, A luas keratan rentas, δ perbezaan, L panjang, q keupayaan galas tanah",
+            "Kayu terbahagi kepada kayu keras (daun lebar, biji berkulit) dan kayu lembut (tumbuhan kon, daun jarum)",
+            "Ketumpatan kayu keras: berat lebih 880 kg/m³, sederhana 720–880 kg/m³, ringan 401–719 kg/m³; kayu lembut kurang 400 kg/m³",
+            "Sifat utama kayu ialah kekuatan, modulus keanjalan, ketahanlasakan dan kemasan rupa; kandungan lembapan 8% bagi kerja dalam rumah dan 15% bagi kerja luaran",
+            "Keluli mengandungi karbon antara 0.12% hingga 1.8%; gred 43 ialah keluli lembut manakala gred 50 dan 55 ialah keluli tegangan tinggi",
+            "Kekuatan tegangan keluli gred 43, 50 dan 55 ialah 165 N/mm², 230 N/mm² dan 280 N/mm²",
+            "Enam sifat keluli: kekuatan, keanjalan, kemuluran, rintangan kakisan, rintangan kebakaran, pengecutan dan pengembangan",
+            "Tegangan genting keluli ialah 55°C; tegasan izin = tegasan alah bahagi faktor keselamatan",
+            "Konkrit = simen + batu baur halus + batu baur kasar + air; contoh nisbah campuran 1:2:4 dan 1:3:6",
+            "Tiga jenis konkrit: konkrit jisim (tanpa tetulang), konkrit bertetulang dan konkrit prategasan (prategangan serta pascategangan)",
+            "Bata bersaiz 215 mm × 102.5 mm × 65 mm; jenis bata tanah liat, pasir kapur atau silika, dan simen; penyerapan bata tidak melebihi 15% beratnya"
+          ]
+        },
+        {
+          "code": "2.1.2",
+          "title": "Ujian Penurunan dan Ujian Mampatan Konkrit",
+          "nodes": [
+            "Ujian penurunan (slump test) menentukan kebolehkerjaan konkrit baharu; ujian mampatan (cube test) menentukan kekuatan konkrit terkeras",
+            "Alatan ujian penurunan: frustrum berbentuk kon, rod pemadat keluli, pembaris keluli dan plat tapak",
+            "Prosedur ujian penurunan: isi frustrum sebanyak empat lapisan, setiap lapisan dipadatkan 25 kali hentakan",
+            "Frustrum ditarik menegak secara perlahan, kemudian terbalikkan di sebelah runtuhan dan ukur penurunan serta jenisnya",
+            "Penurunan sebenar menunjukkan konkrit berkualiti tinggi; penurunan ricih menunjukkan kurang simen dan tidak jeleket",
+            "Penurunan runtuh menunjukkan bancuhan terlalu basah dan konkrit bermutu rendah",
+            "Jadual konsistensi: terlalu kering 0 mm, sangat keras 0–12.7 mm, keras 12.7–25.4 mm, plastik keras 25.4–50.8 mm",
+            "Plastik 50.8–101.6 mm, cair 101.6–152.4 mm dan sangat cair 152.4–203.2 mm",
+            "Acuan kiub piawai ialah 150 mm × 150 mm × 150 mm atau 100 mm × 100 mm × 100 mm",
+            "Prosedur kiub: isi tiga lapisan dengan 35 hentakan setiap lapisan; selepas 24 jam acuan ditanggalkan dan kiub direndam air untuk kuring",
+            "Ujian kekuatan dibuat pada umur 7, 14 dan 28 hari; konkrit biasanya mencapai 70% kekuatan pada hari ke-7 dan 99% kekuatan pada hari ke-28"
+          ]
+        },
+        {
+          "code": "2.1.3",
+          "title": "Aspek-aspek Penentuan Bahan Binaan Berdasarkan Keperluan Pembinaan",
+          "nodes": [
+            "Tiga aspek penentuan bahan binaan ialah aspek kos bahan, aspek kualiti bahan dan aspek kecekapan bahan",
+            "Kos bahan dianggarkan sebanyak 40% hingga 60% daripada kos keseluruhan sesuatu projek",
+            "Kos bahan merangkumi kos asal bahan, kos penghantaran, kos penyimpanan dan kos pembaziran",
+            "Harga anggaran kos bahan hendaklah mengikut harga pasaran semasa dan harga bahan di lokasi pembinaan",
+            "Kualiti bahan binaan digredkan kepada gred A, gred B dan gred C yang melambangkan kualiti dan harga bahan",
+            "Kualiti bahan terbahagi kepada kualiti bahan itu sendiri dan kualiti bahan yang dipasang serta disepadukan dengan komponen lain",
+            "Bahan yang tidak mengikut spesifikasi atau mutu rendah akan menyebabkan berlakunya runtuhan struktur di tapak bina",
+            "Kecekapan bahan merujuk kepada keupayaan bahan binaan menanggung beban yang bakal dikenakan ke atasnya",
+            "Kaedah pembinaan yang moden dapat meningkatkan kecekapan dan keefisienan bahan binaan"
+          ]
+        },
+        {
+          "code": "2.1.4",
+          "title": "Justifikasi Pemilihan Bahan Binaan yang Lestari",
+          "nodes": [
+            "Pemilihan bahan lestari mengambil kira penerapan konsep bangunan hijau, pembangunan lestari dan pembinaan bangunan lestari",
+            "Penerapan konsep bangunan hijau menghasilkan keadaan seimbang antara sektor pembinaan dan persekitaran global",
+            "Pembangunan lestari dalam industri pembinaan dapat memelihara alam sekitar serta menjimatkan kos bahan dan tenaga",
+            "Pembinaan bangunan lestari mempertimbangkan kesan alam sekitar, kepekaan ekonomi dan kesesuaian struktur sosial setempat",
+            "Penggunaan lestari bermaksud penggunaan sumber pada masa ini tanpa menjejaskan keupayaan generasi akan datang",
+            "Pencemaran daripada tapak bina ialah isu alam sekitar yang menjejaskan kualiti persekitaran fizikal dan manusia",
+            "Pemaju perlu meneliti kesan projek terhadap alam sekitar dan bukan sekadar melihat keuntungan semata-mata",
+            "Sektor kerajaan, badan profesional dan syarikat swasta di Malaysia mula mengambil perhatian mengurangkan masalah alam sekitar",
+            "Pembinaan lestari bertujuan menghasilkan struktur yang memenuhi kualiti hidup sambil melindungi kecekapan alam sekitar"
+          ]
+        },
+        {
+          "code": "2.1.5",
+          "title": "Kepentingan Penggunaan Bahan Binaan yang Lestari",
+          "nodes": [
+            "Penggunaan bahan binaan lestari amat penting kerana ia melibatkan alam sekitar dan kos pembinaan",
+            "Menjimatkan kos keseluruhan proses pembinaan",
+            "Menggalakkan kitar semula dan penggunaannya dalam pembinaan bangunan",
+            "Menggalakkan amalan pembinaan menggunakan bahan-bahan yang mesra alam dan semula jadi",
+            "Memelihara sumber alam semula jadi yang digunakan sebagai bahan binaan",
+            "Penghasilan produk baharu dibuat di kilang dan mengurangkan sisa buangan di tapak bina",
+            "Menghasilkan produk yang mudah dipasang dan diselenggara",
+            "Penggunaan lestari memenuhi kehendak semasa tanpa menjejaskan keupayaan alam dan ekonomi generasi akan datang",
+            "Rajah 2.18 menyenaraikan enam kepentingan: jimat kos, kitar semula, bahan mesra alam, jaga sumber, mudah pasang dan produk kilang"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.2",
+      "title": "Struktur Binaan",
+      "subtopics": [
+        {
+          "code": "2.2.1",
+          "title": "Definisi dan Jenis Struktur Binaan",
+          "nodes": [
+            "Struktur ialah binaan kejuruteraan yang terdiri daripada satu atau lebih komponen yang disusun agar menanggung beban sendiri dan beban dikenakan tanpa perubahan bentuk yang nyata",
+            "Beban yang ditanggung struktur terbahagi kepada dua iaitu beban mati dan beban kenaan",
+            "Beban mati (dead load) terhasil daripada komponen struktur itu sendiri dan dikenali sebagai beban diri",
+            "Ciri beban mati: nilai beban tetap dan kedudukan beban tidak berubah; contohnya berat rasuk, berat lantai dan berat dinding",
+            "Beban kenaan (live load) bertindak ke atas komponen struktur dan dikenali sebagai beban hidup",
+            "Ciri beban kenaan: nilai berubah-ubah dan kedudukan boleh berubah-ubah; contohnya berat manusia dan perabot",
+            "Struktur jisim menanggung beban kenaan dengan bergantung pada jisimnya sendiri, contohnya empangan",
+            "Struktur kerangka dibina berdasarkan komponen tertentu yang diatur dalam bentuk geometri",
+            "Komponen yang menerima beban akan memindahkan beban kepada komponen lain melalui bentuk geometrinya",
+            "Contoh struktur kerangka ialah bangunan dan jambatan"
+          ]
+        },
+        {
+          "code": "2.2.2",
+          "title": "Struktur Kerangka Bangunan",
+          "nodes": [
+            "Struktur kerangka bangunan terdiri daripada substruktur dan superstruktur",
+            "Substruktur ialah struktur bangunan yang berada di bawah permukaan tanah atau aras bumi",
+            "Kerja substruktur merangkumi memancang tanda, memancang ukur dan aras, penggalian tanah, kerja tetulang dan kerja konkrit",
+            "Komponen substruktur: kerja cerucuk jika perlu, asas tunggul tiang, tingkat bawah tanah dan lapisan asas batu pejal",
+            "Superstruktur ialah struktur bangunan yang berada di atas permukaan tanah atau aras bumi",
+            "Pembinaan superstruktur berperingkat: struktur tiang, rasuk, lantai, dinding, tangga dan bumbung",
+            "Seterusnya komponen dinding, pintu, tingkap, siling dan kemasan",
+            "Contoh struktur kerangka bangunan dua tingkat: bumbung, rasuk bumbung, tiang, lantai atas, rasuk bumi, asas, tunggul tiang dan tangga",
+            "Beban superstruktur dipindahkan ke substruktur dan seterusnya ke tanah melalui komponen yang tersusun"
+          ]
+        },
+        {
+          "code": "2.2.3",
+          "title": "Fungsi Komponen Substruktur dan Superstruktur dalam Bangunan",
+          "nodes": [
+            "Setiap komponen struktur bangunan mempunyai fungsinya tersendiri untuk memberi kestabilan kepada bangunan",
+            "Asas: menerima dan mengagihkan beban bangunan kepada tanah di bawahnya dengan selamat",
+            "Tiang: menerima beban daripada rasuk dan memindahkannya kepada asas bangunan",
+            "Rasuk: menerima beban daripada lantai dan memindahkannya kepada tiang",
+            "Lantai: menerima beban mati atau beban kenaan secara langsung dan memindahkannya kepada rasuk",
+            "Dinding: pembahagi ruang sesuatu bangunan dan menyediakan ruang untuk pemasangan pintu serta tingkap",
+            "Tangga: menghubungkan aras lantai bawah dengan aras lantai atas",
+            "Bumbung: melindungi bangunan daripada hujan, panas, angin dan habuk serta menstabilkan suhu dalam bangunan",
+            "Perjalanan beban bermula daripada lantai, kepada rasuk, kepada tiang, kepada asas dan akhirnya ke tanah",
+            "Komponen superstruktur menerima beban dan memindahkannya ke komponen substruktur sebelum disalurkan ke tanah"
+          ]
+        },
+        {
+          "code": "2.2.4",
+          "title": "Asas",
+          "nodes": [
+            "Asas ialah komponen paling bawah bangunan yang terletak di bawah permukaan tanah dan tidak kelihatan",
+            "Fungsi asas: menerima dan memindahkan beban bangunan ke tanah serta menstabilkan struktur bangunan",
+            "Asas cetek: kedudukan binaan tidak melebihi 3 m kedalaman dan mengagihkan beban secara melebar berdekatan permukaan tanah",
+            "Asas dalam: kedudukan binaan melebihi 3 m kedalaman dan mengagihkan beban jauh ke dalam tanah",
+            "Asas cetek terbahagi kepada asas pad, asas jalur dan asas rakit; asas dalam ialah asas cerucuk",
+            "Asas pad: alas kepada tiang bagi bangunan berkerangka tidak melebihi empat tingkat, dibina konkrit 1:2:4",
+            "Asas pad: tebal tidak kurang daripada 150 mm, unjuran U ≥ T, kedalaman D antara 450 hingga 1500 mm",
+            "Asas jalur dibina selari di bawah tembok; lebar minimum 450 mm dan tebal minimum 150 mm",
+            "Asas jalur biasa [U = T] bagi tanah padat; kesan ricih 45° diatasi dengan menggunakan tetulang",
+            "Asas jalur lebar [U > T] bagi tanah keupayaan galas rendah seperti kawasan paya; lebar minimum 0.9 m",
+            "Asas jalur dalam [U < T] bagi tanah jeleket seperti tanah liat; had kedalaman sehingga 0.9 m dan menjimatkan kos",
+            "Asas rakit bagi keupayaan galas rendah dan enapan tidak sekata: papak padu, rasuk dan papak, serta bersel"
+          ]
+        },
+        {
+          "code": "2.2.5",
+          "title": "Faktor Pemilihan Jenis Asas Bangunan",
+          "nodes": [
+            "Tiga faktor pemilihan jenis asas ialah keadaan tanah, kandungan lembapan tanah serta jenis dan saiz struktur",
+            "Keadaan tanah: keupayaan galas yang tinggi sesuai dengan asas cetek iaitu asas pad atau asas jalur",
+            "Keupayaan galas rendah dan lembap sesuai dengan asas rakit; galas terlalu rendah dan enapan tinggi sesuai dengan asas cerucuk",
+            "Asas cerucuk sering digunakan di kawasan paya, lombong atau dermaga pelabuhan",
+            "Kandungan lembapan tanah mempengaruhi keupayaan galas tanah; asas cerucuk digunakan pada tanah lembapan tinggi",
+            "Jenis dan saiz struktur: saiz dan reka bentuk bangunan, agihan beban daripada superstruktur serta jumlah beban keseluruhan",
+            "Asas pad dan asas rakit sesuai untuk binaan tidak melebihi empat tingkat; contoh rumah banglo dan tembok penahan",
+            "Asas jalur sesuai untuk dinding tanggung beban tidak melebihi empat tingkat pada tanah galas tinggi",
+            "Asas cerucuk sesuai untuk binaan melebihi empat tingkat pada tanah galas rendah, contoh rumah pangsa dan kondominium"
+          ]
+        },
+        {
+          "code": "2.2.6",
+          "title": "Pengiraan Saiz Asas Pad Berdasarkan Situasi Pembinaan",
+          "nodes": [
+            "Saiz asas dipengaruhi oleh keupayaan galas tanah; prinsip keupayaan galas tanah boleh ditentukan dengan Prinsip Terzanghi",
+            "Keupayaan galas tanah q = P / A, iaitu jumlah beban pada dasar asas dibahagi dengan luas aras",
+            "Keupayaan galas bersih qn = q – γz, iaitu keupayaan galas tambahan bersih pada aras asas",
+            "Keupayaan galas muktamad bersih qfn = qf – γz, dengan γ ialah berat unit tanah dan z ialah kedalaman dasar asas",
+            "Faktor keselamatan FK = qfn / qn; reka bentuk selamat jika qfn lebih daripada qn atau FK lebih daripada 1",
+            "Dua cara menentukan saiz asas: mengganggarkan saiz dan merujuk keselamatannya, atau menetapkan FK dan mengira saiz optimum",
+            "Contoh 1: asas pad 1.2 m × 1.2 m, beban P = 250 kN, z = 1.4 m, qf = 342 kN/m², γ = 19 kN/m³",
+            "Contoh 1: q = 250 / (1.2 × 1.2) = 173.6 kN/m² dan qn = 173.6 – 19(1.4) = 147.0 kN/m²",
+            "Contoh 1: qfn = 342 – 19(1.4) = 315.4 kN/m² dan FK = 315.4 / 147.0 = 2.1, jadi reka bentuk selamat kerana FK lebih daripada 1",
+            "Contoh 2: beban P = 300 kN, z = 1.5 m, qf = 400 kN/m², FK = 1.8 dan saiz tiang 200 mm × 200 mm",
+            "Contoh 2: qfn = 400 – 19(1.5) = 371.5 kN/m², qn = 371.5 / 1.8 = 206.4 kN/m², q = 206.4 + 28.5 = 234.9 kN/m²",
+            "Contoh 2: A = 300 / 234.9 = 1.277 m², L = √1.277 = 1.130 m dibundarkan kepada 1200 mm; U = (1200 – 200) / 2 = 500 mm dan T = U = 500 mm"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.3",
+      "title": "Rasuk",
+      "subtopics": [
+        {
+          "code": "2.3.1",
+          "title": "Jenis-jenis Rasuk",
+          "nodes": [
+            "Rasuk ialah komponen struktur yang mengufuk; beban diterima daripada lantai, bumbung dan dinding",
+            "Empat jenis rasuk mengikut cara disokong: rasuk disokong mudah, rasuk julur, rasuk selanjar dan rasuk hujung terikat",
+            "Rasuk disokong mudah: disokong pin pada hujung A dan rola pada hujung B",
+            "Apabila dikenakan beban, bahagian bawah rasuk mengalami tegasan tegangan dan permukaan atas mengalami tegasan mampatan",
+            "Oleh itu tetulang utama diperlukan pada bahagian bawah bagi rasuk konkrit disokong mudah",
+            "Hujung pin membenarkan putaran sahaja; hujung rola membenarkan pergerakan mengufuk dan putaran",
+            "Rasuk julur terikat hanya pada hujung A manakala hujung B bebas; permukaan atas tegangan dan bawah mampatan",
+            "Bagi rasuk julur, tetulang utama diperlukan pada bahagian atas permukaan rasuk",
+            "Rasuk selanjar disokong sekurang-kurangnya tiga tempat; bahagian tengah mengalami lenturan maksimum",
+            "Pada penyokong rasuk selanjar, permukaan atas mengalami tegangan dan permukaan bawah mampatan, jadi tetulang diperlukan di situ",
+            "Rasuk hujung terikat: kedua-dua hujung diikat tegar sehingga tiada pergerakan mengufuk, menegak dan putaran",
+            "Jenis penyokong: rola, pin, pin dan rola serta hujung terikat; hujung terikat menghasilkan daya RAx, RAy dan momen MA"
+          ]
+        },
+        {
+          "code": "2.3.2",
+          "title": "Jenis-jenis Beban yang Bertindak Pada Rasuk Disokong Mudah",
+          "nodes": [
+            "Dua kategori cara pengagihan beban ialah beban titik dan beban teragih seragam",
+            "Beban titik atau beban tumpu bertindak pada suatu keluasan yang amat kecil dan menghampiri satu titik",
+            "Contoh beban titik yang paling mudah ialah beban yang disangkutkan pada rasuk",
+            "Beban teragih seragam bertindak seragam di sepanjang rentang rasuk, contohnya beban lantai ke atas rasuk",
+            "Beban teragih seragam setara dengan beban titik yang bertindak di tengah rentang rasuk",
+            "Nilai beban setara ialah hasil darab keamatan beban teragih w dengan panjang L, iaitu wL",
+            "Rasuk disokong mudah dengan beban titik di tengah: RAy = RBy = separuh daripada beban titik",
+            "Rasuk disokong mudah dengan beban teragih seragam: RAy = RBy = wL / 2",
+            "Daya yang bertindak pada rasuk terdiri daripada daya tindak balas, daya ricih dan momen lentur"
+          ]
+        },
+        {
+          "code": "2.3.3",
+          "title": "Penentuan Daya Tindak Balas, Daya Ricih dan Momen Lentur",
+          "nodes": [
+            "Daya tindak balas berlawanan arah dengan beban dan jumlahnya sama dengan jumlah beban; dikira dengan prinsip momen",
+            "Daya ricih ialah jumlah algebra beban ke atas atau ke bawah pada rasuk dan bersifar dalam keadaan keseimbangan pugak",
+            "Momen lentur ialah jumlah algebra momen yang dihasilkan beban di kiri atau kanan keratan rasuk",
+            "Momen pada sokong pin dan rola ialah sifar, manakala momen pada hujung terikat bukan sifar",
+            "Langkah 1: lukis gambar rajah jasad bebas untuk menunjukkan semua daya pada rasuk",
+            "Contoh rasuk 8 m dengan beban titik 24 kN di tengah: ΣMA = 0, RBy × 8 m = 24 kN × 4 m, maka RBy = 12 kN",
+            "Kemudian ΣFy = 0: RAy + RBy = 24 kN, maka RAy = 12 kN; beban ditanggung sama rata kerana bertindak di tengah",
+            "Beban teragih seragam 10 kN/m pada rasuk 8 m: F = wL = 10 × 8 = 80 kN, maka RA = RB = 40 kN",
+            "Contoh rasuk 10 m dengan beban titik 80 kN pada 4 m dari kiri: ΣMB = 0, RA × 10 m = 80 kN × 6 m, maka RA = 48 kN",
+            "Kemudian ΣFy = 0: RA + RB = 80 kN, maka RB = 80 kN – 48 kN = 32 kN",
+            "Pada 0 ≤ x ≤ 4: F = RA = 48 kN dan M = 48x kNm; apabila x = 0, F = 48 kN dan M = 0 kNm",
+            "Pada 4 ≤ x ≤ 10: F = 48 – 80 = –32 kN; M pada x = 4 ialah 192 kNm dan pada x = 10 ialah 48(10) – 80(6) = 0 kNm"
+          ]
+        },
+        {
+          "code": "2.3.4",
+          "title": "Penghasilan Gambar Rajah Daya Ricih dan Momen Lentur",
+          "nodes": [
+            "Bentuk gambar rajah daya ricih dan momen lentur bagi rasuk disokong mudah bergantung pada jenis beban, iaitu titik dan teragih seragam",
+            "Langkah GDR: pengiraan daya dimulakan dari kiri ke kanan rasuk",
+            "Daya yang bertindak ke atas adalah positif dan daya yang bertindak ke bawah ialah negatif",
+            "Jumlah daya ricih pada hujung terakhir kanan rasuk yang disokong mudah ialah sifar",
+            "Langkah GML: pengiraan dimulakan dari kiri ke kanan dan momen dikira dari satu titik ke satu titik secara berasingan",
+            "Jumlah momen bagi titik hujung rasuk disokong mudah bersamaan dengan sifar",
+            "Contoh 2: rasuk 8 m dengan beban teragih seragam 40 kN/m, maka RA = RB = 40(8) / 2 = 160 kN",
+            "Daya ricih: V0 = 160 kN, V2 = 80 kN, V4 = 0 kN, V6 = –80 kN dan V8 = –160 kN",
+            "Momen lentur: M0 = 0, M2 = 240, M4 = 320, M6 = 240 dan M8 = 0 kNm",
+            "GDR beban teragih seragam ialah garis lurus menurun dari +160 kN ke –160 kN; positif di sebelah kiri tengah rasuk dan negatif di sebelah kanan",
+            "GML bagi beban teragih seragam ialah lengkung dengan nilai maksimum 320 kNm pada tengah rentang",
+            "Contoh 1: GDR beban titik 80 kN pada 4 m iaitu 48 kN positif dan –32 kN negatif; GML dari 0 ke 192 kNm dan kembali ke 0"
+          ]
+        },
+        {
+          "code": "2.3.5",
+          "title": "Kepentingan Keseimbangan Daya Terhadap Struktur Binaan",
+          "nodes": [
+            "Keseimbangan daya perlu dianalisis agar bangunan berdiri dengan kukuh dan kuat untuk menampung bebanan yang diterimanya",
+            "Mendapatkan saiz dan bentuk bahan binaan yang sesuai dan tepat dengan beban yang akan ditanggung",
+            "Mendapatkan bahan binaan yang sesuai dengan beban yang akan ditanggung",
+            "Memberikan jaminan keselamatan terhadap bangunan yang dibina",
+            "Membantu menjimatkan kos pembinaan melalui pemilihan bahan dan saiz bahan binaan yang sesuai",
+            "Menghasilkan struktur bangunan yang kukuh",
+            "Prinsip keseimbangan yang digunakan: jumlah momen terhadap satu titik sifar (ΣMA = 0) dan jumlah daya arah menegak sifar (ΣFy = 0)",
+            "Struktur yang seimbang dapat menanggung beban sendiri dan beban dikenakan tanpa mengalami perubahan bentuk yang nyata",
+            "Analisis keseimbangan daya memastikan daya tindak balas, daya ricih dan momen lentur berada dalam had yang boleh ditanggung"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Bahan binaan utama: kayu, keluli, konkrit dan bata; ciri serta sifatnya perlu diketahui sebelum dipilih",
+        "Kayu: kumpulan keras dan lembut; sifat utama kekuatan, modulus keanjalan, ketahanlasakan dan kemasan rupa",
+        "Keluli: kandungan karbon 0.12%–1.8%, gred 43, 50 dan 55 dengan kekuatan tegangan 165, 230 dan 280 N/mm²",
+        "Konkrit: simen + batu baur halus + batu baur kasar + air dengan nisbah campuran 1:2:4 atau 1:3:6",
+        "Ujian penurunan menentukan kebolehkerjaan konkrit baharu; ujian mampatan menentukan kekuatan konkrit terkeras",
+        "Pemilihan bahan binaan mengambil kira aspek kos (40%–60% kos projek), kualiti (gred A, B, C) dan kecekapan",
+        "Bahan binaan lestari: penerapan konsep bangunan hijau, pembangunan lestari dan pembinaan bangunan lestari",
+        "Struktur menerima beban mati dan beban kenaan; struktur binaan ialah struktur jisim dan struktur kerangka",
+        "Struktur kerangka bangunan terbahagi kepada substruktur di bawah tanah dan superstruktur di atas tanah",
+        "Asas cetek tidak melebihi 3 m (pad, jalur, rakit); asas dalam melebihi 3 m (cerucuk)",
+        "Saiz asas pad dikira dengan q = P/A, qn = q – γz, qfn = qf – γz dan FK = qfn/qn; selamat jika FK lebih daripada 1",
+        "Empat jenis rasuk: disokong mudah, julur, selanjar dan hujung terikat; setiap satu memerlukan tetulang di bahagian tegangan",
+        "Daya pada rasuk: tindak balas, ricih dan momen lentur; keseimbangan dicapai apabila ΣFy = 0 dan ΣM = 0"
+      ]
+    },
+    {
+      "title": "Rumus & Formula",
+      "nodes": [
+        "Tegasan izin = tegasan alah / faktor keselamatan",
+        "Tegasan σ = P/A; terikan ε = δL/L; modulus keanjalan E = σ/ε = PL/(AδL)",
+        "Kandungan lembapan = berat air dalam kayu / berat kayu semasa kering × 100%",
+        "Konkrit = simen + batu baur halus + batu baur kasar + air (nisbah 1:2:4 atau 1:3:6)",
+        "Keupayaan galas tanah q = P / A (beban bahagi luas tapak asas)",
+        "Keupayaan galas bersih qn = q – γz; keupayaan galas muktamad bersih qfn = qf – γz",
+        "Faktor keselamatan FK = qfn / qn; reka bentuk selamat jika FK lebih daripada 1",
+        "Contoh 1: q = 173.6 kN/m², qn = 147.0 kN/m², qfn = 315.4 kN/m² dan FK = 2.1",
+        "Contoh 2: qfn = 371.5, qn = 206.4, q = 234.9 kN/m², A = 1.277 m² → asas 1200 mm × 1200 mm × 500 mm",
+        "Beban teragih seragam: F = wL; tindak balas RA = RB = wL / 2",
+        "Beban titik 24 kN pada rasuk 8 m: RA = RB = 12 kN; beban teragih 10 kN/m: RA = RB = 40 kN",
+        "Momen lentur maksimum: 192 kNm bagi beban titik 80 kN dan 320 kNm bagi beban teragih 40 kN/m"
+      ]
+    },
+    {
+      "title": "Teknik Penyelesaian",
+      "nodes": [
+        "Ujian penurunan: isi frustrum empat lapisan, padatkan 25 hentakan setiap lapisan, tarik menegak dan ukur penurunan",
+        "Ujian mampatan: isi acuan kiub tiga lapisan dengan 35 hentakan setiap lapisan, ujian pada hari ke-7, 14 dan 28",
+        "Tentukan daya tindak balas: lukis gambar rajah jasad bebas, kemudian guna prinsip momen ΣMA = 0",
+        "Selepas itu guna prinsip keseimbangan ΣFy = 0 untuk mencari tindak balas yang kedua",
+        "Beban teragih seragam: kira F = wL terlebih dahulu, kemudian bahagi dua untuk mendapat RA dan RB",
+        "GDR: kira daya dari kiri ke kanan, daya ke atas positif, daya ke bawah negatif, hujung kanan bersifar",
+        "GML: kira momen dari kiri ke kanan pada setiap titik; momen pada hujung disokong mudah bersifar",
+        "Saiz asas pad: kira q, qn dan qfn, semak FK lebih daripada 1; jika kurang, tambah saiz asas",
+        "Contoh 2: qn = qfn/FK, kemudian q = qn + γz, A = P/q, bundarkan L, U = (L – saiz tiang) / 2 dan T = U"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "Kandungan lembapan kayu: 8% bagi kerja dalam rumah dan 15% bagi kerja luaran",
+        "Suhu genting keluli ialah 55°C; kandungan karbon keluli antara 0.12% hingga 1.8%",
+        "Kekuatan tegangan keluli: gred 43 = 165 N/mm², gred 50 = 230 N/mm², gred 55 = 280 N/mm²",
+        "Bata saiz 215 mm × 102.5 mm × 65 mm; penyerapan bata tidak melebihi 15% beratnya",
+        "Konkrit mencapai 70% kekuatan pada hari ke-7 dan 99% kekuatan pada hari ke-28",
+        "Asas cetek tidak melebihi 3 m; tebal minimum asas pad dan jalur ialah 150 mm; lebar minimum asas jalur 450 mm",
+        "Penurunan sebenar = konkrit berkualiti; ricih = kurang simen; runtuh = bancuhan terlalu basah",
+        "Beban mati: nilai tetap dan kedudukan tidak berubah; beban kenaan: nilai dan kedudukan berubah-ubah",
+        "Momen pada sokong pin dan rola bersifar; momen pada hujung terikat bukan sifar",
+        "Jumlah daya ricih pada hujung terakhir kanan rasuk disokong mudah ialah sifar"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Modulus keanjalan — nisbah tegasan dengan terikan yang dialami bahan",
+        "Tegasan — daya pada satu keratan rentas, σ = P/A",
+        "Terikan — nisbah pemanjangan kepada panjang asal, ε = δL/L",
+        "Kemuluran — keupayaan bahan mengalami sifat plastik sebelum putus",
+        "Kebolehkerjaan — sifat konkrit baharu senang atau susah dikendalikan",
+        "Kuring — proses menghalang penyejatan air daripada konkrit yang baru dituang",
+        "Keupayaan galas tanah — keupayaan tanah menanggung binaan dengan selamat",
+        "Faktor keselamatan — nisbah qfn kepada qn bagi sesuatu reka bentuk asas",
+        "Asas cetek — asas yang kedudukannya tidak melebihi 3 m dari permukaan tanah",
+        "Substruktur — struktur bangunan yang berada di bawah permukaan tanah",
+        "Superstruktur — struktur bangunan yang berada di atas permukaan tanah",
+        "Beban mati — beban yang terhasil oleh komponen struktur itu sendiri",
+        "Beban kenaan — beban yang bertindak ke atas komponen struktur",
+        "Daya tindak balas — daya yang bertindak berlawanan arah dengan beban",
+        "Daya ricih — jumlah algebra beban ke atas atau ke bawah pada rasuk",
+        "Momen lentur — jumlah algebra momen yang dihasilkan beban pada keratan rasuk"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Terangkan perbezaan antara beban mati dan beban kenaan dengan memberi contoh setiap satu.",
+        "Namakan empat sifat utama keluli dan huraikan sifat rintangan kebakarannya.",
+        "Huraikan tiga jenis penurunan yang boleh berlaku dalam ujian penurunan dan maksud setiap satu.",
+        "Terangkan prosedur menjalankan ujian mampatan kiub konkrit sehingga keputusan diperoleh.",
+        "Nyatakan tiga aspek penentuan bahan binaan berdasarkan keperluan pembinaan.",
+        "Bezakan asas cetek dan asas dalam serta berikan jenis dan contoh bagi setiap satu.",
+        "Kirakan daya tindak balas pada sokong bagi rasuk 8 m yang menanggung beban titik 24 kN di tengahnya.",
+        "Kirakan RA dan RB bagi rasuk 10 m dengan beban titik 80 kN pada 4 m dari sokong sebelah kiri.",
+        "Terangkan langkah-langkah melukis gambar rajah daya ricih dan gambar rajah momen lentur.",
+        "Nyatakan kepentingan keseimbangan daya terhadap struktur binaan."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Bahan binaan utama: kayu, keluli, konkrit, bata — ciri dan sifat perlu diketahui sebelum dipilih",
+          "Sifat utama kayu: kekuatan, modulus keanjalan, ketahanlasakan, kemasan rupa",
+          "Keluli gred 43, 50, 55; kekuatan tegangan 165, 230, 280 N/mm²; suhu genting 55°C",
+          "Konkrit = simen + batu baur halus + batu baur kasar + air; nisbah 1:2:4 atau 1:3:6",
+          "Ujian penurunan (kebolehkerjaan konkrit baharu) dan ujian mampatan (kekuatan konkrit terkeras)",
+          "Aspek pemilihan bahan: kos (40%–60% kos projek), kualiti (gred A, B, C) dan kecekapan",
+          "Beban mati (nilai tetap) dan beban kenaan (berubah-ubah); struktur jisim dan struktur kerangka",
+          "Asas cetek ≤ 3 m (pad, jalur, rakit); asas dalam > 3 m (cerucuk)",
+          "Empat jenis rasuk: disokong mudah, julur, selanjar, hujung terikat; daya pada rasuk: tindak balas, ricih, momen"
+        ]
+      },
+      {
+        "title": "Rumus & Formula",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "Tegasan izin = tegasan alah / faktor keselamatan",
+          "σ = P/A; ε = δL/L; E = σ/ε = PL/(AδL)",
+          "q = P/A; qn = q – γz; qfn = qf – γz",
+          "FK = qfn/qn; selamat jika FK lebih daripada 1",
+          "Contoh 1: q = 173.6, qn = 147.0, qfn = 315.4 kN/m², FK = 2.1",
+          "Contoh 2: q = 234.9 kN/m², A = 1.277 m² → asas 1200 × 1200 × 500 mm",
+          "F = wL; RA = RB = wL/2 bagi beban teragih seragam",
+          "Beban titik 24 kN pada 8 m → tindak balas 12 kN; 10 kN/m → 40 kN",
+          "Momen maksimum: 192 kNm (beban titik 80 kN) dan 320 kNm (40 kN/m)"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Teknik Penyelesaian",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Ujian penurunan: empat lapisan, 25 hentakan setiap lapisan, tarik frustrum dan ukur",
+          "Ujian mampatan: tiga lapisan, 35 hentakan; ujian pada hari ke-7, 14 dan 28",
+          "Lukis gambar rajah jasad bebas, guna ΣMA = 0 untuk tindak balas pertama",
+          "Kemudian guna ΣFy = 0 untuk tindak balas kedua",
+          "GDR: kira dari kiri ke kanan, ke atas positif, ke bawah negatif, hujung sifar",
+          "GML: kira momen setiap titik dari kiri ke kanan; momen hujung = 0",
+          "Saiz asas: kira q, qn, qfn, semak FK > 1; jika tidak, tambah saiz asas",
+          "Contoh 2: qn = qfn/FK, q = qn + γz, A = P/q, bundarkan L, U = (L – tiang)/2"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "Kandungan lembapan kayu: 8% kerja dalam rumah, 15% kerja luaran",
+          "Karbon keluli 0.12%–1.8%; gred 43 lembut, gred 50 dan 55 tegangan tinggi",
+          "Bata 215 × 102.5 × 65 mm; penyerapan tidak melebihi 15% beratnya",
+          "Konkrit capai 70% kekuatan pada hari ke-7 dan 99% kekuatan pada hari ke-28",
+          "Penurunan sebenar = baik; ricih = kurang simen; runtuh = terlalu basah",
+          "Tebal minimum asas pad dan jalur 150 mm; lebar asas jalur minimum 450 mm",
+          "Momen pada pin dan rola bersifar; pada hujung terikat bukan sifar",
+          "Beban mati tetap kedudukannya; beban kenaan berubah-ubah"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Modulus keanjalan — nisbah tegasan dengan terikan bahan",
+          "Tegasan — daya pada satu keratan rentas, σ = P/A",
+          "Terikan — nisbah pemanjangan kepada panjang asal",
+          "Kemuluran — bahan mengalami sifat plastik sebelum putus",
+          "Kebolehkerjaan — sifat konkrit baharu senang dikendalikan",
+          "Kuring — menghalang penyejatan air daripada konkrit baru",
+          "Keupayaan galas tanah — keupayaan tanah menanggung binaan",
+          "Faktor keselamatan — nisbah qfn kepada qn bagi reka bentuk asas",
+          "Asas cetek — asas tidak melebihi 3 m kedalaman",
+          "Substruktur — struktur bangunan di bawah permukaan tanah",
+          "Superstruktur — struktur bangunan di atas permukaan tanah",
+          "Beban mati — beban daripada komponen struktur sendiri",
+          "Beban kenaan — beban yang bertindak ke atas komponen struktur",
+          "Daya ricih — jumlah algebra beban ke atas atau ke bawah pada rasuk"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Terangkan perbezaan beban mati dan beban kenaan dengan contoh.",
+          "Namakan empat sifat utama keluli dan huraikan rintangan kebakarannya.",
+          "Huraikan tiga jenis penurunan dalam ujian penurunan dan maksudnya.",
+          "Terangkan prosedur ujian mampatan kiub konkrit sehingga keputusan.",
+          "Nyatakan tiga aspek penentuan bahan binaan berdasarkan keperluan.",
+          "Bezakan asas cetek dan asas dalam serta berikan contoh setiap satu.",
+          "Kirakan tindak balas rasuk 8 m dengan beban titik 24 kN di tengah.",
+          "Kirakan RA dan RB bagi rasuk 10 m dengan beban 80 kN pada 4 m.",
+          "Terangkan langkah melukis gambar rajah daya ricih dan momen lentur.",
+          "Nyatakan kepentingan keseimbangan daya terhadap struktur binaan."
+        ]
+      }
+    ]
+  ]
+}

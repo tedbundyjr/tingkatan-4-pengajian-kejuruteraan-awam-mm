@@ -1,0 +1,356 @@
+{
+  "chapter": 4,
+  "slug": "bab-04-ukur-kejuruteraan",
+  "title": "Ukur Kejuruteraan",
+  "subject": "Pengajian Kejuruteraan Awam Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Pengajian Kejuruteraan Awam Tingkatan 4 (KPM)",
+  "root_title": "BAB 4: UKUR KEJURUTERAAN",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "4.1",
+      "title": "Kerja Geomatik (Ukur Tanah)",
+      "subtopics": [
+        {
+          "code": "4.1.1",
+          "title": "Tujuan Kerja Geomatik (Ukur Tanah)",
+          "nodes": [
+            "Kerja geomatik ialah cara atau kesenian mengukur kedudukan relatif titik di atas permukaan bumi dan buatan untuk menghasilkan keadaan sebenar kawasan tersebut",
+            "Titik yang diplot di atas kertas menggunakan skala bersesuaian membentuk pelan atau peta — bangunan, jalan, sungai, longkang dan bukit",
+            "Geomatik dahulunya dikenali sebagai Ukur Tanah, iaitu disiplin mengukur dan memungut maklumat fizikal bumi",
+            "Tujuan kerja geomatik: menentukan sempadan bagi lot-lot tanah",
+            "Menentukan keluasan dan isi padu tanah yang terlibat dalam kerja-kerja tanah",
+            "Menyediakan pelan terkini bagi kawasan projek pembangunan sebagai asas kepada reka bentuk pembinaan",
+            "Memastikan binaan dibuat pada kedudukan yang betul sebagaimana ditunjukkan di atas pelan reka bentuk",
+            "Merekodkan kedudukan akhir binaan termasuk semua pindaan yang dilakukan — ukuran sediabina (as-built)",
+            "Menyediakan titik-titik kawalan berkejituan tinggi bagi tujuan pengawasan binaan-binaan tertentu",
+            "Ukur kejuruteraan: perolehan data spatial bagi reka bentuk, pemancangan tanda (setting out) dan pelan lengkap kerja",
+            "Ukur kadaster: pengeluaran surat hak milik, merizab tanah (jalan, landasan, tali air) dan pengambilan balik tanah untuk kegunaan awam",
+            "Bidang lain: hidrografi (carta nautika, cari gali), topografi (bentuk permukaan), geodetik (titik kawalan tepat), astronomi (azimut terabas), GPSS, fotogrametri dan penderiaan jauh"
+          ]
+        },
+        {
+          "code": "4.1.2",
+          "title": "Kepentingan Kerja Geomatik (Ukur Tanah)",
+          "nodes": [
+            "Geomatik memberi gambaran dan maklumat jelas rupa bentuk muka bumi, sama ada di atas atau di bawah permukaan tanah, secara grafik atau berangka",
+            "Kepentingan kerja geomatik mengikut bidang: geodetik, topografi, kadaster, astronomi, hidrografi, fotogrametri dan kejuruteraan",
+            "Pelan topografi menunjukkan ciri semula jadi seperti pokok, bangunan, sungai dan jalan sebelum kerja pembinaan bermula",
+            "Peta topografi menunjukkan ketinggian dan penggredan untuk kegunaan arkitek, jurutera, Jabatan Perhutanan dan Perancang Bandar",
+            "Pelan kadaster memperlihatkan sempadan harta tanah dan hak tanah lain; diluluskan oleh Pengarah Ukur dan Pemetaan",
+            "Pelan kadaster memberi ukuran pada setiap lot dan maklumat hak harta benda; pelan akui (PA) diperoleh di JUPEM sebagai rujukan pecah bahagi",
+            "Pelan kejuruteraan menunjukkan butiran kerja seperti jalan, kereta api, kolam takungan dan terowong sebagai rujukan jurutera dan arkitek",
+            "Pelan kontur menggambarkan garisan yang menyambung titik ketinggian sama — bukit, lembah dan lereng — untuk menentukan kecuraman cerun",
+            "Jurutera awam guna pelan kontur untuk pilih tapak, anggar kerja jalan raya dan empangan serta menentukan paras berlakunya banjir",
+            "Ukur kawalan dijalankan bagi mencapai ketepatan lebih tinggi daripada ketepatan biasa; kawalan mengufuk dan menegak diselaraskan",
+            "Batu Aras ialah titik di atas tanah atau struktur tetap yang diketahui kedudukan ufuk dan tegak — titik permulaan semua jenis pengukuran",
+            "Ukur pembinaan memerlukan titik kawalan, garisan dan penandaan titik bagi kerja-kerja pembinaan sebuah bangunan"
+          ]
+        },
+        {
+          "code": "4.1.3",
+          "title": "Kaedah Kerja Geomatik (Ukur Tanah) dalam Kejuruteraan Awam",
+          "nodes": [
+            "Tiga peringkat: sebelum — tinjauan kawasan dan carian datum; semasa — pemancangan tanda, ukur aras, ukur terabas, kontur dan ukur butiran; selepas — as-built",
+            "Peninjauan berdasarkan lima faktor: tujuan pengukuran, kejituan kerja, kemudahan sedia ada, kos pengendalian dan masa yang diperuntukkan",
+            "Datum ialah garisan rujukan yang bearing dan jaraknya diakui betul; menjadi asas mencari koordinat yang tetap dan kekal",
+            "Pemancangan tanda memindahkan reka bentuk dalam pelan ke tapak binaan — jalan, bangunan dan longkang — menggunakan teodolit atau total station",
+            "Point off set: titik rujukan dipindahkan contohnya satu meter pada paksi x dan y supaya boleh ditanda semula selepas penggalian",
+            "Ukur aras membentuk garis kolimatan bagi alat dalam satah ufuk; beza tinggi antara dua titik ialah t = t1 – t2",
+            "Istilah ukur aras: aras laras, batu aras, batu aras sementara, pandangan belakang, hadapan, antara dan titik pindah",
+            "Terabas terbuka tidak dimulakan atau diakhiri pada titik berkoordinat, sukar dipelaras dan biasa digunakan untuk mengukur jalan raya",
+            "Terabas tertutup ditamatkan pada garisan permulaan, maka pengukur dapat mengesan sebarang kesilapan semasa kerja ukur",
+            "Kelas terabas: piawai (tikaian sudut tidak melebihi 1″ setiap stesen), kelas pertama (10″), kelas kedua (20″) dan kelas ketiga",
+            "Langkah melaksanakan terabas: peninjauan, pemilihan stesen, penandaan stesen, pengambilan cerapan dan mengukur jarak mendatar",
+            "Kontur menyambung titik-titik yang mempunyai ketinggian sama; ukur butiran menentukan kedudukan pokok, sungai, jalan dan bangunan"
+          ]
+        },
+        {
+          "code": "4.1.4",
+          "title": "Perbandingan Perkembangan Teknologi dalam Kerja Geomatik (Ukur Tanah)",
+          "nodes": [
+            "Teodolit vernier dan optik mengukur sudut ufuk dan pugak; turut digunakan untuk cerapan bintang, matahari dan penentuan anak bulan",
+            "Teodolit digital menunjukkan bacaan sudut secara automatik dan menggunakan Electronic Distance Measurement (EDM) untuk mengukur jarak",
+            "EDM menjimatkan masa dan lebih tepat berbanding kaedah pita; julat jauh boleh diukur dengan stesen kawalan yang sedikit sahaja",
+            "Total Station ialah alat pengukur jarak dan sudut dengan cip memori sehingga bacaan disimpan tanpa perlu buku kerja luar",
+            "GPS bagi navigasi dan penentududukan memberi koordinat tiga dimensi (3D) serentak dengan ketepatan sehingga milimeter (geodetik)",
+            "Alat zaman dahulu: alat teropong dan kaki tiga, serta teodolit dan rantai untuk mengukur jarak",
+            "Automasi ukur: keupayaan sistem atau peranti melaksanakan kerja dengan baik dengan penyeliaan manusia tahap minimum seperti dron",
+            "Smart Station ialah gabungan Total Station dan GPS — lebih mudah, cepat, jimat masa dan meningkatkan ketepatan pengukuran",
+            "Konvensional (1940 hingga 1970-an): tenaga pekerja ramai, masa lama, kos pengendalian tinggi, peralatan murah dan ketepatan agak rendah",
+            "Moden (selepas 1970): hanya dua orang diperlukan, masa singkat, jimat kos perbelanjaan dan ketepatan kerja pengukuran tinggi",
+            "Kos peralatan moden agak tinggi kerana memerlukan teknologi terkini — perbezaan utama dengan peralatan konvensional",
+            "Akibat perkembangan teknologi pesat: alat ukur ditransformasikan; data digital GPS dan dron semakin mendapat perhatian"
+          ]
+        },
+        {
+          "code": "4.1.5",
+          "title": "Prinsip Kerja Ukur Tanah Menggunakan Kaedah Teodolit",
+          "nodes": [
+            "Prinsip kerja ukur tanah: pengukuran sudut dan bearing serta jarak antara stesen ukur sehingga membentuk garisan terabas",
+            "Teodolit mengukur sudut ufuk dan pugak; tripod dan plambab diperlukan untuk mendirisiapkan teodolit",
+            "Semua jenis teodolit mempunyai prinsip kerja yang sama; perbezaan hanya pada kaedah penentuan bacaan sudut sahaja",
+            "Pelarasan sementara: dirikan tripod, pasang dan pusatkan teodolit sehingga plambab berada tepat di atas titik stesen ukur",
+            "Melaras paksi pugak tegak: pusatkan gelembung selari dua skru pelaras, putar alat 90° dan laras dengan skru ketiga, ulang sehingga putaran 180° kekal di tengah",
+            "Menghapuskan paralaks: putarkan kanta mata sehingga bebenang terang, fokus sasaran dengan skru pemfokus, ulang sehingga tiada paralaks",
+            "Pelarasan tetap melalui empat ujian: gelembung plat, garisan kolimatan, paksi sangga dan angkujuh bulatan pugak",
+            "Ujian garisan kolimatan: baca bearing pada penyilang kiri dan kanan ke sasaran yang sama; perbezaan kedua-duanya mestilah tepat 180°",
+            "Contoh pelarasan: 27° 31′ 00″ dan 207° 32′ 40″ — selisih 01′ 40″, bahagi dua (50″) untuk pembetulan bacaan penyilang kanan",
+            "Pengukuran sudut ufuk: kaedah bearing digunakan untuk kerja terabas; kaedah sudut hanya untuk menyemak bacaan bearing",
+            "Datum rujukan permulaan ditentukan melalui bearing anggaran, kompas, pelan akui (PA) atau stesen penyegitigaan",
+            "Rujukan setiap stesen ialah bearing garisan belakang; mengikut peraturan ukur Malaysia panjangnya mestilah tidak kurang dari 30 m"
+          ]
+        },
+        {
+          "code": "4.1.6",
+          "title": "Menganalisis Data Kerja Ukur Teodolit",
+          "nodes": [
+            "Tujuan utama analisis: memastikan kerja ukur teodolit yang dijalankan menepati piawai dan betul",
+            "Tiga kategori selisih dalam kerja ukur teodolit: selisih rawak, selisih besar dan selisih sistematik",
+            "Selisih rawak kecil dan di luar kawalan manusia (cerapan, pelarasan plambab, cuaca); selisih besar berpunca daripada kecuaian — dielakkan dengan mencerap kedua-dua penyilang",
+            "Selisih sistematik berpunca daripada peralatan seperti senggatan pada plat teodolit; dikurangkan dengan mengenal pasti nilai pembetulannya",
+            "Latit ialah jarak unjuran garisan di atas paksi utara-selatan; Dipat ialah hasil jarak unjuran di atas paksi timur-barat",
+            "LATIT = ± (Jarak garisan × kos bearing garisan); positif ke utara, negatif ke selatan",
+            "DIPAT = ± (Jarak garisan × sin bearing garisan); positif ke timur, negatif ke barat",
+            "Garisan 1 ke 2: bearing 59° 40′ 30″, jarak 55.210 m → latit 27.876 m (utara) dan dipat 47.640 m (timur)",
+            "Garisan 2 ke 3: sudut 180° – 150° 35′ 00″ = 29° 25′ 00″, jarak 68.510 m → latit 59.677 m (selatan), dipat 33.649 m (timur)",
+            "Pembukuan koordinat: stesen 1 bermula pada 1000.00 dan 1100.00; stesen 2 menjadi 1027.876 dan 1147.640",
+            "Syarat terabas: Jumlah Latit Utara = Jumlah Latit Selatan dan Jumlah Dipat Timur = Jumlah Dipat Barat; perbezaannya ialah selisih latit dan dipat",
+            "Tikaian lurus = √(Selisih Latit² + Selisih Dipat²) ÷ Jumlah Jarak; contoh 0.054 m ÷ 245.025 m ≈ 1:4538 (buku: 1:5000) — kelas kedua"
+          ]
+        },
+        {
+          "code": "4.1.7",
+          "title": "Mencadangkan Aras Formasi Berdasarkan Dapatan Kerja Ukur Teodolit",
+          "nodes": [
+            "Aras formasi terbaik dicadangkan menggunakan ukur aras teodolit yang dilaraskan dalam keadaan mengufuk 90° dalam semua peringkat projek",
+            "Kaedah asas: staf pandangan belakang selalunya diletak di atas batu aras; bacaan pertama diambil setelah alat didirisiapkan",
+            "Pembukuan kaedah naik dan turun dilakukan bagi memastikan kerja ukur aras benar dan selisih dikurangkan",
+            "Prosedur: dirikan alat di titik 1, PB di BM, PA di A dan B, PH di C; pindah alat ke titik 2 dengan PB disambung di C, PA di D dan PH di E",
+            "Alat dipindah ke titik 3 dengan pandangan belakang di E, kemudian berakhir dengan pandangan hadapan pada batu aras sementara (TBM)",
+            "Beza tinggi = bacaan pandangan belakang – bacaan pandangan hadapan; hasil positif bermakna keadaan tanah menaik",
+            "Titik A: 2.191 – 2.505 = –0.314 (turun), maka aras laras 49.870 – 0.314 = 49.556 m",
+            "Titik B: 2.505 – 2.325 = +0.180 (naik), maka 49.556 + 0.180 = 49.736 m; titik C pula menjadi 50.565 m",
+            "Semakan aritmetik: ∑ Pandangan Belakang – ∑ Pandangan Hadapan = ∑ Naik – ∑ Turun = AL titik akhir – AL titik pertama",
+            "Contoh: 6.962 – 8.131 = 1.515 – 2.684 = 48.701 – 49.870 = –1.169 m; ketiga-tiga sama, maka kiraan tepat",
+            "Ralat yang dibenarkan = ± 0.012√D m (D dalam km); contoh 0.012√0.210 = 0.006 m, ralat sebenar 0.004 m — kerja ukur diterima",
+            "Aras muka keratan terbahagi kepada keratan memanjang dan keratan melintang; plotan guna datum andaian serta skala pugak dan ufuk"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Kerja geomatik mengukur kedudukan relatif titik di atas permukaan bumi untuk menghasilkan pelan atau peta kawasan",
+        "Geomatik dahulunya dikenali sebagai Ukur Tanah dan kini merangkumi sembilan bidang ukur",
+        "Tujuan: sempadan lot, keluasan dan isi padu tanah, pelan terkini, kedudukan betul, as-built dan titik kawalan",
+        "Kepentingan: pelan topografi, kadaster, kejuruteraan, kontur, tinjauan kawalan dan ukur pembinaan",
+        "Kaedah ukur tanah kejuruteraan awam: pemancangan tanda, ukur aras, ukur terabas, kontur dan ukur butiran",
+        "Peringkat kerja: sebelum (tinjauan, carian datum), semasa (lima kaedah) dan selepas (pengukuran semula as-built)",
+        "Perkembangan teknologi: teropong dan kaki tiga → teodolit dan rantai → EDM → Total Station → GPS dan dron",
+        "Prinsip teodolit: mengukur sudut ufuk dan pugak serta jarak antara stesen sehingga membentuk garisan terabas",
+        "Pelarasan teodolit: pelarasan sementara (pusatkan dan laras paksi pugak) serta pelarasan tetap (empat ujian)",
+        "Data teodolit dianalisis melalui selisih, latit dan dipat, tikaian lurus serta ketepatan mengikut kelas pengukuran",
+        "Latit dan dipat melaras terabas: hasil unjuran garisan di atas paksi utara-selatan dan paksi timur-barat",
+        "Aras formasi dicadangkan daripada ukur aras teodolit dengan pembukuan naik dan turun serta semakan ralat",
+        "Tapak bangunan perlu diaraskan dahulu untuk mengetahui isi padu tanah dipotong atau ditambah serta pemandangan daratan"
+      ]
+    },
+    {
+      "title": "Rumus & Formula",
+      "nodes": [
+        "Beza tinggi, t = t1 – t2, dengan t1 dan t2 ialah bacaan staf di titik A dan titik B",
+        "Ukur pugak: HI = ZA + BS dan ZB = HI – FS",
+        "LATIT = ± (Jarak garisan × kos bearing garisan); positif ke utara, negatif ke selatan",
+        "DIPAT = ± (Jarak garisan × sin bearing garisan); positif ke timur, negatif ke barat",
+        "Garisan 1 ke 2: 55.210 × kos 59° 40′ 30″ = 27.876 m; 55.210 × sin 59° 38′ 30″ = 47.640 m (ikut buku)",
+        "Garisan 2 ke 3: sudut = 180° – 150° 35′ 00″ = 29° 25′ 00″ → latit 59.677 m, dipat 33.649 m",
+        "Koordinat: U/S baharu = U/S lama ± latit; T/B baharu = T/B lama ± dipat (1000.00 + 27.876 = 1027.876)",
+        "Selisih Latit = Jumlah Latit Utara – Jumlah Latit Selatan; Selisih Dipat = Jumlah Dipat Timur – Jumlah Dipat Barat",
+        "Selisih = √(Selisih Latit² + Selisih Dipat²); contoh √(0.026² + 0.047²) = 0.054 m",
+        "Tikaian lurus = √(Selisih Latit² + Selisih Dipat²) ÷ Jumlah Jarak; contoh 0.054 ÷ 245.025 ≈ 1:4538 (buku: 1:5000), kelas kedua",
+        "Bearing selisih: θ = tan⁻¹ (Selisih Dipat ÷ Selisih Latit) = 61° 02′ 56″, maka bearing 1 ke 1' = 241° 02′ 56″",
+        "Ralat yang dibenarkan = ± 0.012√D m, dengan D ialah jumlah jarak dalam unit km"
+      ]
+    },
+    {
+      "title": "Teknik Penyelesaian",
+      "nodes": [
+        "Peninjauan kawasan sebelum kerja ukur: tentukan kaedah mengukur paling sesuai dan kedudukan stesen-stesen ukur",
+        "Dirikikan teodolit: pasang tripod tegak, pusatkan plambab tepat di atas titik stesen, laras gelembung dengan skru pelaras",
+        "Laras paksi pugak tegak: putarkan alat 90° dan 180° sehingga gelembung kekal di tengah tanpa menggerakkan skru pelaras",
+        "Cerapan bearing: set bacaan datum pada penyilang kiri, cerap stesen belakang, kemudian halakan teleskop ke stesen hadapan",
+        "Cerapan sudut pugak: gerakkan skru gerak perlahan penyilang pugak sehingga persilangan bebenang stadia pada bucu sasaran",
+        "Kira latit dan dipat setiap garisan dengan kos dan sin bearing; latit utara atau selatan, dipat timur atau barat",
+        "Bandingkan jumlah latit utara dengan selatan dan jumlah dipat timur dengan barat — perbezaannya ialah selisih",
+        "Kira tikaian lurus = selisih ÷ jumlah jarak, kemudian bandingkan dengan nilai ketepatan minimum kelas pengukuran",
+        "Ukur aras: beza tinggi = bacaan belakang – bacaan hadapan; nilai naik ditambah, nilai turun ditolak daripada aras laras sebelumnya",
+        "Semak aritmetik dan bandingkan ralat sebenar dengan ralat dibenarkan ± 0.012√D; jika ralat sebenar lebih besar, kerja ukur diulangi"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "Geomatik = Ukur Tanah; sembilan bidang termasuk kejuruteraan, kadaster, topografi, GPSS, fotogrametri dan penderiaan jauh",
+        "Pemancangan tanda dilakukan untuk jalan, bangunan dan longkang; point off set disediakan untuk ditanda semula",
+        "Terabas terbuka sukar dipelaras dan biasa untuk ukur jalan raya; terabas tertutup membolehkan kesilapan dikesan",
+        "Tikaian sudut terabas: piawai tidak melebihi 1″ setiap stesen, kelas pertama 10″ dan kelas kedua 20″",
+        "Garisan rujukan bearing mestilah tidak kurang dari 30 m mengikut peraturan ukur yang diamalkan di Malaysia",
+        "Empat ujian teodolit: gelembung plat, garisan kolimatan, paksi sangga dan angkujuh bulatan pugak",
+        "Selisih kerja ukur: rawak (di luar kawalan manusia), besar (kecuaian) dan sistematik (peralatan)",
+        "Latit positif ke utara dan negatif ke selatan; dipat positif ke timur dan negatif ke barat",
+        "Ketepatan minimum mengikut kelas: pertama 1:8000 (ke atas), kedua 1:4000 dan ketiga 1:2000",
+        "Ralat dibenarkan ukur aras = ± 0.012√D m dengan D dalam km; ralat sebenar mesti lebih kecil untuk kerja diterima"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Geomatik — cara atau kesenian mengukur kedudukan relatif titik di atas permukaan bumi",
+        "Datum — garisan rujukan yang bearing dan jaraknya diakui betul bagi sesuatu kerja ukur",
+        "Pemancangan tanda — proses memindahkan reka bentuk dalam pelan ke tapak binaan (setting out)",
+        "Ukur aras — pengukuran perbezaan ketinggian antara titik di atas permukaan bumi",
+        "Garis kolimatan — garis pandangan alat dalam satah ufuk melalui bebenang ufuk bagi alat",
+        "Aras laras — ketinggian titik yang diukur dengan merujuk kepada permukaan aras tetap (datum)",
+        "Batu Aras — titik rujukan tetap yang diketahui nilai ukuran tingginya kepada datum tertentu",
+        "Batu Aras Sementara — titik tetap kurang kekal berdekatan tapak ukur untuk menjimatkan rujukan",
+        "Pandangan Belakang — bacaan staf pertama pada titik yang diketahui ukuran tingginya",
+        "Pandangan Hadapan — bacaan staf terakhir sebelum alat dipindahkan ke kedudukan titik lain",
+        "Titik Pindah — titik yang menerima pandangan hadapan dan kemudiannya pandangan belakang",
+        "Terabas — jaringan titik atau stesen ukur yang ditandakan di atas permukaan tanah",
+        "Kontur — garisan dalam peta yang menyambung titik-titik yang mempunyai ketinggian sama",
+        "Latit — jarak yang terhasil daripada unjuran garisan di atas paksi utara-selatan",
+        "Dipat — hasil jarak unjuran garisan di atas paksi timur-barat",
+        "Tikaian lurus — kadar di antara kesilapan jarak berbanding dengan jumlah jarak yang diukur"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Nyatakan definisi geomatik (ukur tanah) dan terangkan tujuan ia dijalankan.",
+        "Namakan enam tujuan kerja geomatik seperti yang ditunjukkan dalam Rajah 4.1.",
+        "Terangkan lima kepentingan kerja geomatik mengikut kepelbagaian bidang dalam ilmu ukur.",
+        "Nyatakan kaedah kerja ukur tanah dalam kejuruteraan awam.",
+        "Terangkan secara ringkas langkah-langkah dalam melaksanakan terabas.",
+        "Perbezaan antara teknologi peralatan ukur konvensional dan moden.",
+        "Apakah prinsip kerja ukur tanah menggunakan kaedah teodolit?",
+        "Nyatakan empat ujian pelarasan tetap pada alat teodolit (gelembung plat, kolimatan, paksi sangga, angkujuh).",
+        "Apakah maksud latit dan dipat? Hitungkan bagi bearing 26° 10′ 10″ dan jarak 57.348 m.",
+        "Terangkan semakan aritmetik dan cara menguji ketepatan kerja ukur aras."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Geomatik = Ukur Tanah: ukur kedudukan relatif titik untuk hasilkan pelan atau peta",
+          "Enam tujuan: sempadan, keluasan/isi padu, pelan terkini, kedudukan betul, as-built, titik kawalan",
+          "Enam kepentingan: pelan topografi, kadaster, kejuruteraan, kontur, tinjauan kawalan, ukur pembinaan",
+          "Lima kaedah ukur: pemancangan tanda, ukur aras, ukur terabas, kontur dan ukur butiran",
+          "Tiga peringkat: sebelum (tinjauan, datum), semasa (lima kaedah), selepas (as-built)",
+          "Teknologi: teropong dan kaki tiga → teodolit dan rantai → EDM → Total Station → GPS dan dron",
+          "Teodolit ukur sudut ufuk dan pugak serta jarak → garisan terabas",
+          "Analisis data: selisih, latit dan dipat, tikaian lurus, ketepatan kelas pengukuran",
+          "Aras formasi: ukur aras teodolit, pembukuan naik turun, semakan ralat"
+        ]
+      },
+      {
+        "title": "Rumus & Formula",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "Beza tinggi t = t1 – t2",
+          "HI = ZA + BS; ZB = HI – FS",
+          "LATIT = ± (Jarak × kos bearing): + utara, – selatan",
+          "DIPAT = ± (Jarak × sin bearing): + timur, – barat",
+          "Garis 1→2: 55.210 m, 59° 40′ 30″ → latit 27.876 m, dipat 47.640 m",
+          "Garis 2→3: sudut 29° 25′ 00″ → latit 59.677 m, dipat 33.649 m",
+          "Koordinat baharu = koordinat lama ± latit atau dipat",
+          "Selisih = √(Selisih Latit² + Selisih Dipat²) = 0.054 m",
+          "Tikaian lurus = selisih ÷ jumlah jarak = 0.054 ÷ 245.025 ≈ 1:4538 (buku: 1:5000)",
+          "Ralat dibenarkan = ± 0.012√D m (D dalam km)"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Teknik Penyelesaian",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Peninjauan dahulu: pilih kaedah ukur sesuai dan kedudukan stesen",
+          "Dirikan teodolit: tripod tegak, plambab tepat atas titik stesen",
+          "Laras paksi pugak: putar 90° dan 180° sehingga gelembung kekal di tengah",
+          "Set bacaan datum pada penyilang kiri, cerap belakang, kemudian hadapan",
+          "Kira latit/dipat setiap garisan; bandingkan jumlah utara-selatan dan timur-barat",
+          "Tikaian lurus = selisih ÷ jumlah jarak; bandingkan dengan kelas pengukuran",
+          "Beza tinggi = bacaan belakang – hadapan; naik ditambah, turun ditolak",
+          "Semak aritmetik, kemudian bandingkan ralat sebenar dengan ralat dibenarkan"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "Sembilan bidang geomatik: kejuruteraan, kadaster, topografi, GPSS, penderiaan jauh, dll.",
+          "Terabas terbuka: sukar dipelaras, untuk jalan raya; tertutup: kesilapan boleh dikesan",
+          "Tikaian sudut: piawai 1″, kelas pertama 10″, kelas kedua 20″ setiap stesen",
+          "Garisan rujukan bearing: panjang minimum 30 m",
+          "Empat ujian teodolit: gelembung plat, garisan kolimatan, paksi sangga, angkujuh bulatan pugak",
+          "Selisih: rawak (luar kawalan), besar (kecuaian), sistematik (peralatan)",
+          "Latit + ke utara; dipat + ke timur. Jumlah utara = selatan, timur = barat",
+          "Ketepatan minimum: 1:8000 (pertama), 1:4000 (kedua), 1:2000 (ketiga)",
+          "Ralat sebenar ukur aras mesti lebih kecil daripada ± 0.012√D m"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Geomatik — ukur kedudukan relatif titik di atas permukaan bumi",
+          "Datum — garisan rujukan yang bearing dan jaraknya diakui betul",
+          "Pemancangan tanda — pindah reka bentuk pelan ke tapak binaan",
+          "Ukur aras — ukur perbezaan ketinggian antara dua titik",
+          "Aras laras — ketinggian titik merujuk kepada datum tertentu",
+          "Batu Aras — titik rujukan tetap yang arasnya telah diketahui",
+          "Pandangan Belakang — bacaan staf pertama pada titik diketahui tingginya",
+          "Pandangan Hadapan — bacaan staf terakhir sebelum alat dipindah",
+          "Terabas — jaringan titik atau stesen ukur di atas permukaan tanah",
+          "Kontur — garisan peta menyambung titik berketinggian sama",
+          "Latit — unjuran garisan di atas paksi utara-selatan",
+          "Dipat — unjuran garisan di atas paksi timur-barat",
+          "Tikaian lurus — kadar kesilapan jarak berbanding jumlah jarak diukur",
+          "Aras formasi — paras di mana tanah hendak dikerjakan dalam pembinaan"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Nyatakan definisi geomatik (ukur tanah) dan tujuannya.",
+          "Namakan enam tujuan kerja geomatik seperti Rajah 4.1.",
+          "Terangkan lima kepentingan kerja geomatik dalam ilmu ukur.",
+          "Nyatakan kaedah kerja ukur tanah dalam kejuruteraan awam.",
+          "Terangkan langkah-langkah dalam melaksanakan terabas.",
+          "Perbezaan teknologi peralatan ukur konvensional dan moden.",
+          "Apakah prinsip kerja ukur tanah menggunakan kaedah teodolit?",
+          "Nyatakan empat ujian pelarasan tetap pada alat teodolit (gelembung plat, kolimatan, paksi sangga, angkujuh).",
+          "Apakah maksud latit dan dipat? Kira bagi bearing 26° 10′ 10″ dan jarak 57.348 m.",
+          "Terangkan semakan aritmetik dan ujian ketepatan kerja ukur aras."
+        ]
+      }
+    ]
+  ]
+}
